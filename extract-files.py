@@ -24,6 +24,7 @@ from extract_utils_oplus import (
 namespace_imports = [
     'device/oneplus/oneplus12',
     'hardware/oplus',
+    'hardware/pixelworks/interfaces',
     'vendor/oneplus/oneplus12',
     'vendor/qcom/common/vendor/perf',
 ]
@@ -52,13 +53,6 @@ lib_fixups: lib_fixups_user_type = {
         'libpwirishalwrapper',
         'libtriplecam_optical_zoom_control',
         'libtriplecam_video_optical_zoom',
-        'vendor.pixelworks.hardware.display@1.0',
-        'vendor.pixelworks.hardware.display@1.1',
-        'vendor.pixelworks.hardware.display@1.2',
-        'vendor.pixelworks.hardware.display-V2-ndk',
-        'vendor.pixelworks.hardware.feature@1.0',
-        'vendor.pixelworks.hardware.feature@1.1',
-        'vendor.pixelworks.hardware.feature-V1-ndk',
         'vendor.qti.diaghal@1.0',
         'vendor.qti.hardware.dpmaidlservice-V1-ndk',
         'vendor.qti.hardware.dpmservice@1.0',
