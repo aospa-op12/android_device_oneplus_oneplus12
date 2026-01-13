@@ -92,6 +92,7 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display/sdm_display_resolution_extn.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/sdm_display_resolution_extn.xml
 
 $(call soong_config_set_bool,oplus_memc,enabled,true)
+$(call soong_config_set_bool,qtidisplay,bitclk_rate_permissive,true)
 $(call soong_config_set_bool,qtidisplay,legacy_cwb_config,true)
 $(call soong_config_set_bool,qtidisplay,oplus_udfps,true)
 $(call soong_config_set_bool,qtidisplay,pxlw_hw_iris7,true)
