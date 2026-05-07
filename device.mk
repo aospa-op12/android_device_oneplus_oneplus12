@@ -100,6 +100,7 @@ $(call soong_config_set,qtidisplay,pxlw_vendor_namespace,vendor/oneplus/oneplus1
 $(call soong_config_set,qtidisplay,pxlw_color_config_include,$(LOCAL_PATH)/display/include)
 $(call soong_config_set,surfaceflinger,frame_rate_category_high,120)
 $(call soong_config_set,surfaceflinger,frame_rate_category_min,10)
+$(call soong_config_set,surfaceflinger,arr_use_oplus_ltpo_rates,true)
 
 # DRM
 PRODUCT_PACKAGES += \
