@@ -3634,16 +3634,6 @@ vendor/lib64/libminksocket_vendor.so
 vendor/lib64/libnative-api.so
 vendor/lib64/libqcbor.so
 
-# Soter
-odm/lib64/vendor.qti.hardware.soter@1.0.so
-system_ext/app/SoterService/SoterService.apk
-vendor/bin/hw/vendor.qti.hardware.soter-service
-vendor/bin/vendor.qti.hardware.soter-provision
-vendor/etc/init/vendor.qti.hardware.soter-service.rc
-vendor/etc/vintf/manifest/vendor.qti.hardware.soter-service.xml
-vendor/lib64/hw/vendor.qti.hardware.soter-impl.so
-vendor/lib64/vendor.qti.hardware.soter-V1-ndk.so
-
 # SSR
 vendor/bin/ssr_diag
 vendor/bin/ssr_setup
