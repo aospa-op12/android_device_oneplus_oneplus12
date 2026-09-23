@@ -261,10 +261,7 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace(r'(<Name>GamePowerOptFeature</Name>\s*<Enable>)0(<\/Enable>)', r'\g<1>1\g<2>'),
     'vendor/etc/sensors/hals.conf': blob_fixup()
         .add_line_if_missing('sensors.oplus.so'),
-    'vendor/lib64/libcwb_qcom_aidl.so': blob_fixup()
-        .add_needed('libui_shim.so'),
     (
-        'vendor/lib64/libcwb_qcom_aidl.so',
         'vendor/lib64/libpwirishalwrapper.so',
         'odm/lib64/libpwirishalwrapper.so'
     ): blob_fixup()
