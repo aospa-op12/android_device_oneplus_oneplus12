@@ -87,6 +87,7 @@ $(call soong_config_set_bool,qtidisplay,legacy_cwb_config,true)
 $(call soong_config_set_bool,qtidisplay,oplus_udfps,true)
 $(call soong_config_set_bool,qtidisplay,pxlw_hw_iris7,true)
 $(call soong_config_set,qtidisplay,pxlw_vendor_namespace,vendor/oneplus/oneplus12)
+$(call soong_config_set,qtidisplay,pxlw_color_config_include,$(LOCAL_PATH)/display/include)
 
 # DRM
 PRODUCT_PACKAGES += \
