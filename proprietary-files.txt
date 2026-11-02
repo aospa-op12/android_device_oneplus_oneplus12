@@ -2462,12 +2462,6 @@ vendor/etc/display/advanced_sf_offsets.xml
 vendor/etc/display/perf_hint_threshold.xml
 vendor/etc/display/thermallevel_to_fps.xml
 
-# Display firmware
-vendor/firmware/dpAP_full.mbn
-vendor/firmware/dpAP_mini.mbn
-vendor/firmware/dpAP_modemssr.mbn
-vendor/firmware/dpMSA.mbn
-
 # Display services
 vendor/bin/hw/vendor.qti.hardware.display.color-service
 vendor/bin/ppd
@@ -2549,9 +2543,6 @@ vendor/lib64/rfs/dsp/libvpp_frc.so
 vendor/lib64/rfs/dsp/libvpp_svc_skel.so
 vendor/lib64/rfs/dsp/libvpp_vqa_networks.so
 vendor/lib64/rfs/dsp/libworker_pool.so
-
-# ESE
-vendor/lib64/vendor.qti.esepowermanager@1.0.so
 
 # eSIM
 odm/bin/hw/vendor.oplus.hardware.esim@1.0-service
@@ -2803,10 +2794,6 @@ vendor/gpu/kbc/unified_kbcs_64.bin
 vendor/gpu/kbc/unified_ksqs.bin
 
 # HDCP
-vendor/bin/hdcp1prov
-vendor/bin/hdcp2p2prov
-vendor/lib64/libhdcp1prov.so
-vendor/lib64/libhdcp2p2prov.so
 vendor/lib64/libhdcpsrm.so
 vendor/lib64/libmm-hdcpmgr.so
 
@@ -2979,10 +2966,6 @@ vendor/lib64/vendor.qti.hardware.limits@1.0.so
 vendor/lib64/vendor.qti.hardware.limits@1.1.so
 vendor/lib64/vendor.qti.hardware.limits@1.2.so
 
-# Location (Oplus)
-odm/lib64/lib_geofencing.so
-odm/lib64/libqsh.utils.so
-
 # Log core (Oplus)
 odm/bin/oldc_vnd
 odm/lib64/libolc_vnd.so
@@ -3070,18 +3053,6 @@ vendor/lib64/MLPD_2.pickle
 vendor/lib64/MLPD_3.pickle
 vendor/lib64/MLPD_4.pickle
 vendor/lib64/MLPD_5.pickle
-
-# MMI
-vendor/bin/hw/vendor.qti.hardware.factory-service
-vendor/bin/hw/vendor.qti.hardware.factory@1.0-service
-vendor/bin/mmid
-vendor/etc/init/vendor.qti.hardware.factory-service.rc
-vendor/etc/init/vendor.qti.hardware.factory@1.0-service.rc
-vendor/etc/permissions/vendor.qti.hardware.factory.xml
-vendor/etc/vintf/manifest/vendor.qti.hardware.factory.ifactory.xml
-vendor/lib64/vendor.qti.hardware.factory-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.factory@1.0.so
-vendor/lib64/vendor.qti.hardware.factory@1.1.so
 
 # Native public libraries
 vendor/etc/public.libraries.txt
@@ -3383,37 +3354,6 @@ vendor/etc/init/vendor.qti.hardware.servicetrackeraidl-service.rc
 vendor/etc/vintf/manifest/vendor.qti.hardware.servicetrackeraidl-service.xml
 vendor/lib64/hw/vendor.qti.hardware.servicetrackeraidl-impl.so
 
-# QVR
-vendor/bin/qvrdatalogger
-vendor/bin/qvrdatauploader
-vendor/bin/qvrservicetest
-vendor/etc/qvr/cfg/557/0/65536/mtplanai.txt
-vendor/etc/qvr/cfg/557/0/65536/mtplanai_6dof_config.xml
-vendor/etc/qvr/cfg/557/0/65536/mtplanai_qvr_3dof_tracker_config.txt
-vendor/etc/qvr/qvr_hid_device_list.txt
-vendor/etc/qvr/qvr_usb_device_list.txt
-vendor/etc/qvr/qvrservice_config.txt
-vendor/etc/seccomp_policy/qvr@2.0.policy
-vendor/etc/vintf/manifest/vendor.qti.hardware.qxr-service.xml
-vendor/lib64/libDspIOProxy_stub.so
-vendor/lib64/libMapService.so
-vendor/lib64/libQEGA.qti.so
-vendor/lib64/libScenescape.so
-vendor/lib64/libStereoRectifyWrapper.so
-vendor/lib64/libeye_tracking_dsp_sample_stub.so
-vendor/lib64/libhalide_hexagon_host.so
-vendor/lib64/libpolygon.so
-vendor/lib64/libqvr_cam_cdsp_driver_stub.so
-vendor/lib64/libqvr_cdsp_driver_stub.so
-vendor/lib64/libqvr_eyetracking_plugin.so
-vendor/lib64/libqvrcamera_client.qti.so
-vendor/lib64/libqvrcameraplayback.so
-vendor/lib64/libqvrservice.so;DISABLE_DEPS
-vendor/lib64/libqvrservice_client.qti.so
-vendor/lib64/libtracker_6dof_impl.so
-vendor/lib64/vendor.qti.hardware.qxr-V1-ndk.so
-vendor/lib64/vendor.qti.qegahal-V1-ndk_platform.so
-
 # RemoteFS
 vendor/bin/rmt_storage
 vendor/etc/init/vendor.qti.rmt_storage.rc
@@ -3605,18 +3545,6 @@ vendor/lib64/vendor.qti.hardware.radio.uim_remote_client@1.2.so
 vendor/lib64/vendor.qti.hardware.radio.uim_remote_server-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.radio.uim_remote_server@1.0.so
 
-# Risk detection firmware
-odm/vendor/firmware/antdtx.b00
-odm/vendor/firmware/antdtx.b01
-odm/vendor/firmware/antdtx.b02
-odm/vendor/firmware/antdtx.b03
-odm/vendor/firmware/antdtx.b04
-odm/vendor/firmware/antdtx.b05
-odm/vendor/firmware/antdtx.b06
-odm/vendor/firmware/antdtx.b07
-odm/vendor/firmware/antdtx.b08
-odm/vendor/firmware/antdtx.mdt
-
 # SCVE
 vendor/lib64/libFace3DTA.so
 vendor/lib64/libFace3D_hlos.so
@@ -3637,9 +3565,6 @@ vendor/etc/vintf/manifest/android.hardware.secure_element.xml
 vendor/lib64/hw/libEseUtils.so
 vendor/lib64/libGPQeSE.so
 vendor/lib64/libesesbprovision.so
-
-# Secure processor
-vendor/lib64/libspcom.so
 
 # Security
 vendor/bin/hw/android.hardware.security.keymint-service-qti
@@ -3839,13 +3764,6 @@ vendor/bin/ssr_setup
 vendor/bin/subsystem_ramdump
 vendor/lib64/libsubsystem_control.so
 
-# SXR
-vendor/bin/hw/sxrservice
-vendor/etc/init/sxrd.rc
-vendor/etc/seccomp_policy/sxr@2.0.policy
-vendor/lib64/libsxrservice.so
-vendor/lib64/libsxrservice_client.qti.so
-
 # Synx
 vendor/lib64/libos.so
 vendor/lib64/libsynx.so
@@ -3912,24 +3830,7 @@ vendor/lib64/libsi.so
 vendor/lib64/libtrustedapploader.so
 
 # UBWCP
-vendor/bin/ubwcconvert
 vendor/lib64/libubwcp.so
-
-# UFS
-vendor/lib64/libsgutils2.so
-
-# UFS firmware
-odm/firmware/ufs/SAMSUNG-KLUDG4UHDC-B0E1.bin
-odm/firmware/ufs/SAMSUNG-KLUEG4RHHD-B0G1.bin
-odm/firmware/ufs/SAMSUNG-KLUEG8UHDC-B0E1.bin
-odm/firmware/ufs/SAMSUNG-KLUFG8RHDB-B0E1.bin
-odm/firmware/ufs/SAMSUNG-KLUFG8RHHD-B0G1.bin
-odm/firmware/ufs/SAMSUNG-KLUGGARHHD-B0G1.bin
-odm/firmware/ufs/SKhynix-HN8T274EJKX130.bin
-odm/firmware/ufs/move_target_ufs_fw_to_oplusreserve1.sh
-
-# Vibrator
-odm/lib64/libtfavib.so
 
 # Video
 vendor/lib64/libstreamparser.so
@@ -3937,11 +3838,6 @@ vendor/lib64/libvideooptfeature.so
 vendor/lib64/libvideotxr.so
 vendor/lib64/libvideoutils.so
 vendor/lib64/qti.video.utils.videobufferlayout.so
-
-# VM
-vendor/bin/vmmgr
-vendor/etc/init/vmmgr.rc
-vendor/etc/vmmgr.conf
 
 # VPP
 vendor/bin/vppservice
@@ -3976,8 +3872,6 @@ vendor/etc/oplus_Widevine_licenses.pfm
 vendor/lib64/libcpion.so
 
 # WiFi
-odm/bin/init.oplus.wifi.sh
-odm/etc/init/hw/init.oplus.wifi.rc
 odm/etc/wifi/kiwi/bdwlan.b0a
 odm/etc/wifi/kiwi/bdwlan.b0c
 odm/etc/wifi/kiwi/bdwlan.b0e
