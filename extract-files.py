@@ -84,7 +84,6 @@ blob_fixups: blob_fixups_user_type = {
         'odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprint@2.1-service_uff',
         'odm/bin/touchDaemon',
         'vendor/bin/poweropt-service',
-        'vendor/bin/qvrdatauploader',
         'vendor/lib64/libaodoptfeature.so',
         'vendor/lib64/libapengine.so',
         'vendor/lib64/libgamepoweroptfeature.so',
