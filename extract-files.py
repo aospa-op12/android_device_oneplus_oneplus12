@@ -106,6 +106,8 @@ blob_fixups: blob_fixups_user_type = {
     'odm/etc/gps.conf': blob_fixup()
         .binary_regex_replace(b'com.oplus.locationproxy', b'com.google.android.carrierlocation')
         .binary_regex_replace(b'DEBUG_LEVEL = 3', b'DEBUG_LEVEL = 2'),
+    'odm/etc/izat.conf': blob_fixup()
+        .regex_replace(r'(PROCESS_NAME=lowi-server\nPROCESS_ARGUMENT=\nPROCESS_STATE=)DISABLED', r'\1ENABLED'),
     (
         'odm/etc/libnfc-mtp-SN220.conf_22825',
         'odm/etc/libnfc-mtp-SN220.conf_22877',
