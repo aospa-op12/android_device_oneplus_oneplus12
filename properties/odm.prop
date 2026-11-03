@@ -15,6 +15,8 @@ ro.hardware.camera=oemlayer
 persist.vendor.display.pxlw.iris_feature=0x417f0780
 
 # Radio
+persist.vendor.oplus.rtsar.licenses=1
+persist.vendor.oplus.tddsawless.licenses=1
 persist.vendor.radio.force_on_dc=true
 persist.vendor.radio.mdccbsize=164
 persist.vendor.radio.virtualcomm=1
