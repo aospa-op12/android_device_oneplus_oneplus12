@@ -75,6 +75,9 @@ $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 PRODUCT_SET_DEBUGFS_RESTRICTIONS := true
 
 # Display
+PRODUCT_PACKAGES += \
+    OplusMemc
+
 PRODUCT_ODM_PROPERTIES += \
     persist.sys.sf.color_mode=0 \
     vendor.display.disable_hw_recovery_dump=1 \
@@ -84,6 +87,7 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946450791512195.xml \
     $(LOCAL_PATH)/configs/display/sdm_display_resolution_extn.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/sdm_display_resolution_extn.xml
 
+$(call soong_config_set_bool,oplus_memc,enabled,true)
 $(call soong_config_set_bool,qtidisplay,legacy_cwb_config,true)
 $(call soong_config_set_bool,qtidisplay,oplus_udfps,true)
 $(call soong_config_set_bool,qtidisplay,pxlw_hw_iris7,true)
