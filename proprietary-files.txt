@@ -2461,13 +2461,6 @@ vendor/bin/hw/vendor.qti.hardware.display.color-service
 vendor/bin/ppd
 vendor/etc/init/vendor.qti.hardware.display.color-service.rc
 vendor/lib64/libdisp-aba.so
-vendor/lib64/vendor.display.color@1.0.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.display.color@1.1.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.display.color@1.2.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.display.color@1.3.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.display.color@1.4.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.display.color@1.5.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.display.postproc@1.0.so;MODULE_SUFFIX=_vendor
 
 # Display firmware
 vendor/firmware/dpAP_full.mbn
@@ -3694,11 +3687,7 @@ odm/etc/wifi/kiwi/bdwlan.b0e
 odm/etc/wifi/kiwi/bdwlan.elf
 odm/etc/wifi/kiwi/regdb.bin
 odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini
-vendor/bin/cnss-daemon
 vendor/etc/init/init.vendor.wlan.rc
-vendor/etc/wifi/p2p_supplicant_overlay.conf
-vendor/etc/wifi/vendor_cmd.xml
-vendor/etc/wifi/wpa_supplicant_overlay.conf
 
 # WiFi Display
 vendor/bin/wfdhdcphalservice
