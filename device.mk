@@ -325,6 +325,7 @@ PRODUCT_PACKAGES += \
 
 # Touch
 PRODUCT_PACKAGES += \
+    OplusTouchSettings \
     TouchGestures \
     vendor.lineage.touch-service.oplus
 
