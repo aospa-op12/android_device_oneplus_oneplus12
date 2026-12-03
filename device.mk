@@ -281,7 +281,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     android.hardware.sensors-service.oplus-multihal \
     sensors.dynamic_sensor_hal \
-    sensors.fusionlight \
+    sensors.oplus \
     sensors.udfps \
     vendor.lineage.oplus_als.service
 
