@@ -302,6 +302,7 @@ PRODUCT_COPY_FILES += \
 $(call soong_config_set,oplus_sensors,uses_tap_sensor,true)
 $(call soong_config_set,oplus_sensors,uses_double_tap_sensor,true)
 $(call soong_config_set,oplus_sensors,uses_als_capture,true)
+$(call soong_config_set_bool,OPLUS_SENSORS,ENABLE_FUSIONLIGHT,true)
 
 # Shipping API
 BOARD_SHIPPING_API_LEVEL := 34
