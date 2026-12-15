@@ -79,42 +79,7 @@ on property:sys.boot_completed=1
     chown audioserver audio /sys/bus/i2c/devices/4-0035/rw
     chmod 0660 /sys/bus/i2c/devices/4-0035/rw
 
-    # Network
-    copy /vendor/etc/O_STX_platform_license.pfm /mnt/vendor/persist/data/pfm/licenses/O_STX_platform_license.pfm
-    chmod 0600 /mnt/vendor/persist/data/pfm/licenses/O_STX_platform_license.pfm
-    chown system system /mnt/vendor/persist/data/pfm/licenses/O_STX_platform_license.pfm
-
-    copy /odm/etc/oem_stx_platform_license.pfm /mnt/vendor/persist/data/pfm/licenses/oem_stx_platform_license.pfm
-    chmod 0600 /mnt/vendor/persist/data/pfm/licenses/oem_stx_platform_license.pfm
-    chown system system /mnt/vendor/persist/data/pfm/licenses/oem_stx_platform_license.pfm
-
-    copy /vendor/etc/O_TDD-Bypass_platform_license.pfm /mnt/vendor/persist/data/pfm/licenses/O_TDD-Bypass_platform_license.pfm
-    chmod 0600 /mnt/vendor/persist/data/pfm/licenses/O_TDD-Bypass_platform_license.pfm
-    chown system system /mnt/vendor/persist/data/pfm/licenses/O_TDD-Bypass_platform_license.pfm
-
-    copy /vendor/etc/O_TDD-Bypass_SM7675_platform_license.pfm /mnt/vendor/persist/data/pfm/licenses/O_TDD-Bypass_SM7675_platform_license.pfm
-    chmod 0600 /mnt/vendor/persist/data/pfm/licenses/O_TDD-Bypass_SM7675_platform_license.pfm
-    chown system system /mnt/vendor/persist/data/pfm/licenses/O_TDD-Bypass_SM7675_platform_license.pfm
-
     # Widevine
     copy /vendor/etc/oplus_Widevine_licenses.pfm /mnt/vendor/persist/data/pfm/licenses/oplus_Widevine_licenses.pfm
     chmod 0600 /mnt/vendor/persist/data/pfm/licenses/oplus_Widevine_licenses.pfm
     chown system system /mnt/vendor/persist/data/pfm/licenses/oplus_Widevine_licenses.pfm
-
-on property:debug.edge_grip_suppression=0
-    setprop persist.vendor.edge_grip_suppression 0
-
-on property:debug.edge_grip_suppression=1
-    setprop persist.vendor.edge_grip_suppression 1
-
-on property:debug.edge_grip_suppression=2
-    setprop persist.vendor.edge_grip_suppression 2
-
-on property:debug.edge_grip_suppression=3
-    setprop persist.vendor.edge_grip_suppression 3
-
-on property:debug.edge_grip_suppression=4
-    setprop persist.vendor.edge_grip_suppression 4
-
-on property:debug.edge_grip_suppression=5
-    setprop persist.vendor.edge_grip_suppression 5

@@ -27,6 +27,7 @@ from extract_utils_oplus import (
 namespace_imports = [
     'device/oneplus/oneplus12',
     'hardware/oplus',
+    'hardware/pixelworks/interfaces',
     'vendor/oneplus/oneplus12',
     'vendor/qcom/common/vendor/perf',
 ]
@@ -146,13 +147,6 @@ lib_fixups: lib_fixups_user_type = {
         'libpwirishalwrapper',
         'libtriplecam_optical_zoom_control',
         'libtriplecam_video_optical_zoom',
-        'vendor.pixelworks.hardware.display@1.0',
-        'vendor.pixelworks.hardware.display@1.1',
-        'vendor.pixelworks.hardware.display@1.2',
-        'vendor.pixelworks.hardware.display-V2-ndk',
-        'vendor.pixelworks.hardware.feature@1.0',
-        'vendor.pixelworks.hardware.feature@1.1',
-        'vendor.pixelworks.hardware.feature-V1-ndk',
         'vendor.qti.diaghal@1.0',
         'vendor.qti.hardware.dpmaidlservice-V1-ndk',
         'vendor.qti.hardware.dpmservice@1.0',
@@ -198,12 +192,12 @@ lib_fixups: lib_fixups_user_type = {
         'vendor.qti.hardware.dpmservice@1.1',
         'vendor.qti.hardware.embmssl@1.0',
         'vendor.qti.hardware.embmssl@1.1',
-        'vendor.qti.hardware.factory-V1-ndk',
         'vendor.qti.hardware.limits@1.0',
         'vendor.qti.hardware.limits@1.1',
         'vendor.qti.hardware.limits@1.2',
         'vendor.qti.hardware.mwqemadapter@1.0',
         'vendor.qti.hardware.mwqemadapteraidlservice-V1-ndk',
+        'vendor.qti.hardware.qxr-V1-ndk',
         'vendor.qti.hardware.radio.am@1.0',
         'vendor.qti.hardware.radio.ims@1.0',
         'vendor.qti.hardware.radio.ims@1.1',
@@ -256,7 +250,6 @@ lib_fixups: lib_fixups_user_type = {
         'vendor.qti.latencyaidlservice-V1-ndk',
         'vendor.qti.hardware.cacert@1.0',
         'vendor.qti.hardware.embmsslaidl-V1-ndk',
-        'vendor.qti.hardware.qxr-V1-ndk',
         'vendor.qti.hardware.vpp-V1-ndk',
     ): lib_fixup_vendor_suffix,
 }
@@ -278,6 +271,10 @@ blob_fixups: blob_fixups_user_type = {
     'odm/etc/gps.conf': blob_fixup()
         .binary_regex_replace(b'com.oplus.locationproxy', b'com.google.android.carrierlocation')
         .binary_regex_replace(b'DEBUG_LEVEL = 3', b'DEBUG_LEVEL = 2'),
+    'odm/etc/init/init.network.rc': blob_fixup()
+        .regex_replace(r'/\* (Huo\.Chen@SYSTEM\.RF, 2024/09/06, Add for ICC) \*/', r'# \1'),
+    'odm/etc/izat.conf': blob_fixup()
+        .regex_replace(r'(PROCESS_NAME=lowi-server\nPROCESS_ARGUMENT=\nPROCESS_STATE=)DISABLED', r'\1ENABLED'),
     (
         'odm/etc/libnfc-mtp-SN220.conf_22825',
         'odm/etc/libnfc-mtp-SN220.conf_22877',
@@ -355,6 +352,9 @@ blob_fixups: blob_fixups_user_type = {
     ): blob_fixup()
         .regex_replace('.*media_codecs_(google_audio|google_c2|google_telephony|google_video).*\n', '')
         .regex_replace('media_codecs_vendor_audio', 'media_codecs_dolby_vision'),
+    'vendor/etc/init/android.hardware.bluetooth@1.1-service-qti.rc': blob_fixup()
+        .regex_replace('capabilities BLOCK_SUSPEND NET_ADMIN\n', 'capabilities BLOCK_SUSPEND NET_ADMIN SYS_NICE\n')
+        .regex_replace('\n    capabilities SYS_NICE\n', '\n'),
     'vendor/etc/init/nicmd.rc': blob_fixup()
         .regex_replace(
             r'(service\s+vendor\.nicmd\s+/system/vendor/bin/nicmd\s*\n\s*class\s+main)',
@@ -403,15 +403,12 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/etc/pwr/PowerFeatureConfig.xml': blob_fixup()
         .regex_replace(r'(<Name>GamePowerOptFeature</Name>\s*<Enable>)0(<\/Enable>)', r'\g<1>1\g<2>'),
     'vendor/etc/sensors/hals.conf': blob_fixup()
-        .add_line_if_missing('sensors.oplus.so')
-        .regex_replace('sensors.qsh.so', 'sensors.fusionlight.so'),
+        .add_line_if_missing('sensors.udfps.so')
+        .regex_replace('sensors.qsh.so', 'sensors.oplus.so'),
     'vendor/lib64/libcamera2ndk_vendor.so': blob_fixup()
         .replace_needed('android.frameworks.cameraservice.device-V1-ndk.so', 'android.frameworks.cameraservice.device-V3-ndk.so')
         .replace_needed('android.frameworks.cameraservice.service-V1-ndk.so', 'android.frameworks.cameraservice.service-V3-ndk.so'),
-    'vendor/lib64/libcwb_qcom_aidl.so': blob_fixup()
-        .add_needed('libui_shim.so'),
     (
-        'vendor/lib64/libcwb_qcom_aidl.so',
         'vendor/lib64/libpwirishalwrapper.so',
         'odm/lib64/libpwirishalwrapper.so'
     ): blob_fixup()

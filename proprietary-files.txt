@@ -1,11 +1,7 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
 ## are from OnePlus 12 (CPH2573_16.0.9.400(EX01)).
 
-# Current blobs with deps disabled:
-# com.oplus.node.mvgsat, com.oplus.node.sstabphoto, com.qti.node.dewarp, com.qti.chi.override, libcamximageformatutils, libchifeature2 depends on multiple versions of the same aidl_interface: android.hardware.graphics.allocator-V1-ndk, android.hardware.graphics.allocator-V2-ndk-source
-# libqvrservice depends on multiple versions of the same aidl_interface: android.hardware.graphics.allocator-V1-ndk, android.hardware.graphics.allocator-V2-ndk-source
-
-# ACDBs
+# ACDB
 odm/etc/acdbdata/FTM/acdb_cal.acdb
 odm/etc/acdbdata/FTM/workspaceFileXml.qwsp
 odm/etc/acdbdata/Audio_Parameter_Version.txt
@@ -58,7 +54,6 @@ vendor/etc/acdbdata/nn_vad_models/fai__3.0.0_0.0__eai_3.4_enpuv4.pmd
 
 # ADSP
 vendor/bin/adsprpcd
-vendor/bin/audioadsprpcd;REQUIRED=vendor.qti.audio-adsprpc-service.rc
 vendor/bin/loadalgo
 vendor/etc/init/vendor.qti.adsprpc-guestos-service.rc
 vendor/lib64/libadsp_default_listener.so
@@ -66,8 +61,6 @@ vendor/lib64/libadsprpc.so
 vendor/lib64/libloadalgo_stub.so
 
 # ADSP modules
-odm/lib/rfsa/adsp/aiboost/signed/libQnnHtpV75Skel.so
-odm/lib/rfsa/adsp/aiboost/signed/libaiboostubwc_skel.so
 odm/lib/rfsa/adsp/capi_v3_oprec.so
 odm/lib/rfsa/adsp/libCalculator_skel.so
 odm/lib/rfsa/adsp/libQnnHtpV75.so
@@ -101,98 +94,67 @@ vendor/lib/rfsa/adsp/libqvr_dsp_driver_skel.so
 vendor/lib/rfsa/adsp/libtracker_6dof_skel_8450.so
 vendor/lib/rfsa/adsp/nearby.napp_header
 vendor/lib/rfsa/adsp/nearby.so
-vendor/lib64/rfs/dsp/libQ6MSFR_manager_skel.so
-vendor/lib64/rfs/dsp/libVppAisQnnHtp.so
-vendor/lib64/rfs/dsp/libVppFrcQnnHtp.so
-vendor/lib64/rfs/dsp/libapn_dsp_skel.so
-vendor/lib64/rfs/dsp/libbitml_nsp_73nb_skel.so
-vendor/lib64/rfs/dsp/libbitml_nsp_75na_skel.so
-vendor/lib64/rfs/dsp/libdpp_engine_skel.so
-vendor/lib64/rfs/dsp/libdspCV_skel.so
-vendor/lib64/rfs/dsp/libevadsp.so
-vendor/lib64/rfs/dsp/libfastcvadsp.so
-vendor/lib64/rfs/dsp/libfastcvdsp_skel.so
-vendor/lib64/rfs/dsp/libhdr_skel.so
-vendor/lib64/rfs/dsp/libhme_dsp_skel.so
-vendor/lib64/rfs/dsp/libmobilenet_dsp_frc.so
-vendor/lib64/rfs/dsp/libmobilenet_dsp_frc_networks.so
-vendor/lib64/rfs/dsp/libnsp_ipc_cdsp_skel.so
-vendor/lib64/rfs/dsp/libosie_skel.so
-vendor/lib64/rfs/dsp/libqsegnetengine_dsp_skel.so
-vendor/lib64/rfs/dsp/libscveT2T_skel.so
-vendor/lib64/rfs/dsp/libvpp_ais.so
-vendor/lib64/rfs/dsp/libvpp_ais_networks.so
-vendor/lib64/rfs/dsp/libvpp_frc.so
-vendor/lib64/rfs/dsp/libvpp_svc_skel.so
-vendor/lib64/rfs/dsp/libvpp_vqa_networks.so
-vendor/lib64/rfs/dsp/libworker_pool.so
 
 # ANT+
 vendor/lib64/hw/com.dsi.ant@1.0-impl.so
-
-# ANT+ firmware
-odm/vendor/firmware/antdtx.b00
-odm/vendor/firmware/antdtx.b01
-odm/vendor/firmware/antdtx.b02
-odm/vendor/firmware/antdtx.b03
-odm/vendor/firmware/antdtx.b04
-odm/vendor/firmware/antdtx.b05
-odm/vendor/firmware/antdtx.b06
-odm/vendor/firmware/antdtx.b07
-odm/vendor/firmware/antdtx.b08
-odm/vendor/firmware/antdtx.mdt
 
 # Audio
 odm/lib64/lib_lvacfs.so
 odm/lib64/liblvacfs_wrapper.so
 odm/lib64/libtfa98xx.so
 vendor/bin/qsap_voiceui
-vendor/etc/models/acd/environment.eai
-vendor/etc/models/acd/event.eai
-vendor/etc/models/acd/music.eai
-vendor/etc/models/acd/speech.eai
-vendor/etc/models/vui/sm8_gr1UsPdk6XsMfcn220819Enpu4FloateAIv34.uim
-vendor/etc/models/vui/sm8_gr3UsMFCN230612eAIv34ENPUv4Float.uim
 vendor/etc/seccomp_policy/qsap_voiceui.policy
-vendor/lib64/libAlacSwDec.so
-vendor/lib64/libApeSwDec.so
-vendor/lib64/libEvrcSwCodec.so
-vendor/lib64/libFlacSwDec.so
-vendor/lib64/libPeripheralStateUtils.so
-vendor/lib64/libVoiceSdk.so
 vendor/lib64/libadm.so
 vendor/lib64/libaudiofeaturestats.so
-vendor/lib64/libcapiv2svacnnvendor.so
-vendor/lib64/libcapiv2svarnnvendor.so
-vendor/lib64/libcapiv2udk7vendor.so
-vendor/lib64/libcapiv2uvvendor.so
 vendor/lib64/libdsd2pcm.so
-vendor/lib64/libeai_fixed.so
-vendor/lib64/libeai_float.so
-vendor/lib64/liblistensoundmodel2vendor.so
 vendor/lib64/libmcs.so
 vendor/lib64/libqtigefar.so
-vendor/lib64/libtensorflowlite_c.so:vendor/lib64/libtensorflowlite_c_vendor.so;FIX_SONAME
 vendor/lib64/libvui_dmgr.so
 vendor/lib64/libvui_dmgr_client.so
 vendor/lib64/vendor.qti.voiceprint@1.0.so
 
-# Audio ASR
+# Audio (ASR)
 vendor/etc/ASR_binary/Whisper/libSnpeHtpV75Skel.so
 vendor/etc/ASR_binary/Whisper/speech_float.eai
+
+# Audio (Codecs)
+vendor/lib64/libAlacSwDec.so
+vendor/lib64/libApeSwDec.so
+vendor/lib64/libEvrcSwCodec.so
+vendor/lib64/libFlacSwDec.so
+vendor/lib64/libQcelp13SwCodec.so
+
+# Audio (Listen)
+vendor/lib64/libVoiceSdk.so
+vendor/lib64/libcapiv2svacnnvendor.so
+vendor/lib64/libcapiv2svarnnvendor.so
+vendor/lib64/libcapiv2udk7vendor.so
+vendor/lib64/libcapiv2uvvendor.so
+vendor/lib64/libeai_fixed.so
+vendor/lib64/libeai_float.so
+vendor/lib64/liblistensoundmodel2vendor.so
+vendor/lib64/libtensorflowlite_c.so:vendor/lib64/libtensorflowlite_c_vendor.so;FIX_SONAME
 
 # Audio configs
 odm/etc/mixer_paths.xml
 odm/etc/resourcemanager.xml
 odm/etc/usecaseKvManager.xml
 
-# Audio firmware
-odm/firmware/tfa98xx.cnt
-
-# Audio FX modules
+# Audio effects
 vendor/lib64/soundfx/libasphere.so
 vendor/lib64/soundfx/libquasar.so
 vendor/lib64/soundfx/libshoebox.so
+
+# Audio firmware
+odm/firmware/tfa98xx.cnt
+
+# Audio models
+vendor/etc/models/acd/environment.eai
+vendor/etc/models/acd/event.eai
+vendor/etc/models/acd/music.eai
+vendor/etc/models/acd/speech.eai
+vendor/etc/models/vui/sm8_gr1UsPdk6XsMfcn220819Enpu4FloateAIv34.uim
+vendor/etc/models/vui/sm8_gr3UsMFCN230612eAIv34ENPUv4Float.uim
 
 # Audio params
 odm/etc/lvacfs_params/2mic/LVACFS_Calibration360_2mic.dat
@@ -277,7 +239,506 @@ vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.0.so
 vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.1.so
 
 # Camera
+vendor/bin/hw/vendor.qti.camera.provider-service_64
+vendor/etc/init/vendor.qti.camera.provider-service_64.rc
+vendor/etc/vintf/manifest/vendor.qti.camera.aon-impl.xml
+vendor/etc/vintf/manifest/vendor.qti.camera.offlinecamera-impl.xml
+vendor/etc/vintf/manifest/vendor.qti.camera.postproc-impl.xml
+vendor/etc/vintf/manifest/vendor.qti.camera.provider.xml
+vendor/lib64/hw/camera.qcom.sm8650.so
+vendor/lib64/hw/camera.qcom.so
+vendor/lib64/libGCore4Cell_32E2.so
+vendor/lib64/libRGBC.so
+vendor/lib64/libSonyIMX471RmscLibrary.so
+vendor/lib64/libaidenoiser.so
+vendor/lib64/libaidenoiserv2.so
+vendor/lib64/libarcsoft_triple_sat.so;MODULE_SUFFIX=_vendor
+vendor/lib64/libarcsoft_triple_zoomtranslator.so;MODULE_SUFFIX=_vendor
+vendor/lib64/libbitmlengine.so
+vendor/lib64/libbitmlenginev2.so
+vendor/lib64/libcamerapostproc.so
+vendor/lib64/libdepthcomputation.so
+vendor/lib64/libdualcam_optical_zoom_control.so;MODULE_SUFFIX=_vendor
+vendor/lib64/libdualcam_video_optical_zoom.so;MODULE_SUFFIX=_vendor
+vendor/lib64/libeepromcutter.so
+vendor/lib64/libhdr10plus.so
+vendor/lib64/libhdr_stub.so
+vendor/lib64/libhme.so
+vendor/lib64/libipebpsstriping.so
+vendor/lib64/libipebpsstriping170.so
+vendor/lib64/libipebpsstriping480.so
+vendor/lib64/libisphwsetting.so
+vendor/lib64/libjni_aidenoiserutilv2.so
+vendor/lib64/libjni_imageutil.so
+vendor/lib64/libjpege.so
+vendor/lib64/libmctfengine_stub.so
+vendor/lib64/libmfGhostDetection.so
+vendor/lib64/libmfec.so
+vendor/lib64/libmidasserviceintf.so
+vendor/lib64/libmidasserviceintf_aidl.so
+vendor/lib64/libmmcamera_bestats.so
+vendor/lib64/libmmcamera_cac.so
+vendor/lib64/libmmcamera_lscv35.so
+vendor/lib64/libmmcamera_mfnr.so
+vendor/lib64/libmmcamera_mfnr_t4.so
+vendor/lib64/libmmcamera_pdpc.so
+vendor/lib64/libmmcamera_pnc.so
+vendor/lib64/libopencv.so
+vendor/lib64/libopencv3a.so
+vendor/lib64/libopestriping.so
+vendor/lib64/libpnc_cl_program.bin
+vendor/lib64/libqll.so
+vendor/lib64/libqll10.so
+vendor/lib64/libqllengine.so
+vendor/lib64/libqsegnet.so
+vendor/lib64/libqshcamera.so
+vendor/lib64/libsfeShiftExtrapolation.so
+vendor/lib64/libspectre.so
+vendor/lib64/libswregistrationalgo.so
+vendor/lib64/libtfestriping.so
+vendor/lib64/libtriplecam_optical_zoom_control.so;MODULE_SUFFIX=_vendor
+vendor/lib64/libtriplecam_video_optical_zoom.so;MODULE_SUFFIX=_vendor
+vendor/lib64/libubifocus.so
+vendor/lib64/libvideoml.so
+vendor/lib64/vendor.qti.hardware.camera.aon-service-impl.so
+vendor/lib64/vendor.qti.hardware.camera.offlinecamera-service-impl.so
+vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so
+
+# Camera (CamX)
+vendor/lib64/camx.device-impl.so
+vendor/lib64/camx.provider-impl.so
+vendor/lib64/libcamxcommonutils.so
+vendor/lib64/libcamxexternalformatutils.so
+vendor/lib64/libcamxfdengine.so
+vendor/lib64/libcamxhwnodecontext.so
+vendor/lib64/libcamxifestriping.so
+vendor/lib64/libcamximageformatutils.so;DISABLE_DEPS
+vendor/lib64/libcamxjson.so
+vendor/lib64/libcamxncsdatafactory.so
+vendor/lib64/libcamxqsatalgo.so
+vendor/lib64/libcamxsettingsmanager.so
+vendor/lib64/libcamxstatscore.so
+vendor/lib64/libcamxswispiqmodule.so
+vendor/lib64/libcamxswprocessalgo.so
+vendor/lib64/libcamxtintlessalgo.so
+
+# Camera (CHI)
+vendor/lib64/hw/com.qti.chi.offline.so
+vendor/lib64/hw/com.qti.chi.override.so;DISABLE_DEPS
+vendor/lib64/com.qti.camx.chiiqutils.so
+vendor/lib64/com.qti.chiusecaseselector.so
+vendor/lib64/com.qti.feature2.afbrckt.so
+vendor/lib64/com.qti.feature2.anchorsync.so
+vendor/lib64/com.qti.feature2.demux.so
+vendor/lib64/com.qti.feature2.derivedoffline.so
+vendor/lib64/com.qti.feature2.fusion.so
+vendor/lib64/com.qti.feature2.generic.so
+vendor/lib64/com.qti.feature2.gs.sm8650.so
+vendor/lib64/com.qti.feature2.hdr.so
+vendor/lib64/com.qti.feature2.mcreprocrt.so
+vendor/lib64/com.qti.feature2.memcpy.so
+vendor/lib64/com.qti.feature2.metadataserializer.so
+vendor/lib64/com.qti.feature2.mfsr.so
+vendor/lib64/com.qti.feature2.ml.so
+vendor/lib64/com.qti.feature2.mux.so
+vendor/lib64/com.qti.feature2.qcfa.so
+vendor/lib64/com.qti.feature2.rawhdr.so
+vendor/lib64/com.qti.feature2.realtimeserializer.so
+vendor/lib64/com.qti.feature2.rt.so
+vendor/lib64/com.qti.feature2.rtmcx.so
+vendor/lib64/com.qti.feature2.serializer.so
+vendor/lib64/com.qti.feature2.statsregeneration.so
+vendor/lib64/com.qti.feature2.stub.so
+vendor/lib64/com.qti.feature2.swmf.so
+vendor/lib64/com.qti.qseeaon.so
+vendor/lib64/com.qti.qseeutils.so
+vendor/lib64/com.qti.settings.sm8650.so
+vendor/lib64/com.qti.stats.common.so
+vendor/lib64/com.qualcomm.mcx.distortionmapper.so
+vendor/lib64/com.qualcomm.mcx.linearmapper.so
+vendor/lib64/com.qualcomm.mcx.nonlinearmapper.so
+vendor/lib64/com.qualcomm.mcx.policy.mfl.so
+vendor/lib64/com.qualcomm.qti.mcx.usecase.extension.so
+vendor/lib64/libchifeature2.so;DISABLE_DEPS
+vendor/lib64/libchilog.so
+vendor/lib64/libcom.qti.chinodeutils.so
+vendor/lib64/libcommonchiutils.so
+
+# Camera (Oplus)
 odm/bin/hw/vendor.oplus.hardware.cammidasservice-V1-service
+odm/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc
+odm/etc/vintf/manifest/manifest_oplus_camera_rfi.xml
+odm/etc/vintf/manifest/manifest_oplus_cammidasservice_aidl.xml
+odm/etc/vintf/manifest/manifest_oplus_sendextcamcmd.xml
+odm/lib64/hw/camera.oemlayer.so
+odm/lib64/lib2DSlender.so
+odm/lib64/libAF.so
+odm/lib64/libAIEngine.so
+odm/lib64/libAlgoInterface.so
+odm/lib64/libAlgoProcess.so
+odm/lib64/libAncFilter.so
+odm/lib64/libAncHumVideoBase.so
+odm/lib64/libAncHumanDoubleExposure.so
+odm/lib64/libAncHumanSegFigureFusion.so
+odm/lib64/libAncSegBaseSdk.so
+odm/lib64/libAncSegMultiSdk.so
+odm/lib64/libAncSegmentSdk.so
+odm/lib64/libBasicTonePhoto.so
+odm/lib64/libBokehPre.so
+odm/lib64/libCNamaSDK_vendor.so
+odm/lib64/libCOppLceTonemapAPI.so
+odm/lib64/libCS.so
+odm/lib64/libCaptureBokeh.so
+odm/lib64/libDeVIS.so
+odm/lib64/libEIS.so
+odm/lib64/libEISLive.so
+odm/lib64/libFDClite.so
+odm/lib64/libFaceBeautyCap.so
+odm/lib64/libFaceBeautyJni.so
+odm/lib64/libFaceBeautyPICap.so
+odm/lib64/libFaceBeautyPre.so
+odm/lib64/libFaceDistortionCorrection.so
+odm/lib64/libFilterWrapper.so
+odm/lib64/libHDRDetection.so
+odm/lib64/libHIS.so
+odm/lib64/libImageWarpMask.so;FIX_SONAME
+odm/lib64/libNamaWrapper.so
+odm/lib64/libODNN.so
+odm/lib64/libOGLManager.so
+odm/lib64/libOPAlgoCamAIBeautyBodyDetection.so
+odm/lib64/libOPAlgoCamAiBeautyEyeRetouchCn.so
+odm/lib64/libOPAlgoCamAiBeautyFaceRetouchCn.so
+odm/lib64/libOPAlgoCamAiUnifySkin.so
+odm/lib64/libOPAlgoCamFaceBeautyCap.so
+odm/lib64/libOPAlgoCamFaceRestore.so
+odm/lib64/libOPAlgoCamHybridRaw.so
+odm/lib64/libOPAlgoCamSinglePortrait.so
+odm/lib64/libOPLUSMotionDetection.so
+odm/lib64/libOplusPDCore.so
+odm/lib64/libOpo_awb.so
+odm/lib64/libPerfectColor.so
+odm/lib64/libPerfectlyClearCruxOpt.so
+odm/lib64/libPlatformValidatorShared.so
+odm/lib64/libPolarrRender.so
+odm/lib64/libPreviewDecisionOld.so
+odm/lib64/libRedeyeReduce.so
+odm/lib64/libSuperRaw.so
+odm/lib64/libSuperTextWrapper.so
+odm/lib64/libSwYokinScale.so
+odm/lib64/libUpScale.so
+odm/lib64/libVDBayerHDR.so
+odm/lib64/libVDBlurless.so;FIX_SONAME
+odm/lib64/libVDExternal.so
+odm/lib64/libVDSuperPhotoAPI.so;FIX_SONAME
+odm/lib64/libWaterMark.so
+odm/lib64/libXDocProcessSDK.so
+odm/lib64/libYTCommon.so
+odm/lib64/lib_rectify.so
+odm/lib64/libaecCustom.so
+odm/lib64/libaecCustomParamParser.so
+odm/lib64/libafCustomParamParser.so
+odm/lib64/libaideblur.so
+odm/lib64/libaisal.so
+odm/lib64/libaisd.so
+odm/lib64/libaiseg.so
+odm/lib64/libaisr.so
+odm/lib64/libalCFR.so
+odm/lib64/libalog.so
+odm/lib64/libancbase_rt_fusion.so;FIX_SONAME
+odm/lib64/libancbase_segbase.so
+odm/lib64/libancbase_segment.so
+odm/lib64/libancbase_segmulti.so
+odm/lib64/libapsexif.so
+odm/lib64/libapsjpeg.so
+odm/lib64/libapspng.so
+odm/lib64/libapsultrahdr.so
+odm/lib64/libapsyuv.so
+odm/lib64/libarc.fusion.so
+odm/lib64/libarc.ion.so
+odm/lib64/libarcsoft_ai_moon.so
+odm/lib64/libarcsoft_distortion_correction.so
+odm/lib64/libarcsoft_dual_sat.so
+odm/lib64/libarcsoft_dual_zoomtranslator.so
+odm/lib64/libarcsoft_dualcam_bokeh_api.so
+odm/lib64/libarcsoft_dualcam_refocus_left.so
+odm/lib64/libarcsoft_dualcam_refocus_preview.so
+odm/lib64/libarcsoft_dualcam_refocus_uw.so
+odm/lib64/libarcsoft_hdr_couple_api.so
+odm/lib64/libarcsoft_hdr_denoise_api.so
+odm/lib64/libarcsoft_high_dynamic_range.so
+odm/lib64/libarcsoft_high_dynamic_range_couple.so
+odm/lib64/libarcsoft_high_dynamic_range_couple_v4.so
+odm/lib64/libarcsoft_high_dynamic_range_v4.so
+odm/lib64/libarcsoft_lensstaindetection.so
+odm/lib64/libarcsoft_long_exposure_capture.so;FIX_SONAME
+odm/lib64/libarcsoft_long_exposure_preview.so;FIX_SONAME
+odm/lib64/libarcsoft_low_light_hdr.so
+odm/lib64/libarcsoft_merge_hdr_denoise_api.so
+odm/lib64/libarcsoft_preview_antibanding.so
+odm/lib64/libarcsoft_qnnhtp.so
+odm/lib64/libarcsoft_quad_sr_grf.so
+odm/lib64/libarcsoft_quad_super_resolution_raw.so
+odm/lib64/libarcsoft_quad_super_resolution_raw_func.so
+odm/lib64/libarcsoft_scbokeh_video.so
+odm/lib64/libarcsoft_smart_denoise.so
+odm/lib64/libarcsoft_smart_denoise_v4.so
+odm/lib64/libarcsoft_tfm.so
+odm/lib64/libarcsoft_triple_sat.so
+odm/lib64/libarcsoft_triple_zoomtranslator.so
+odm/lib64/libarcsoft_turbo_fusion_raw_portrait_super_night.so
+odm/lib64/libarcsoft_turbo_fusion_raw_super_night.so
+odm/lib64/libarcsoft_turbo_hdr_grf.so
+odm/lib64/libarcsoft_turbo_hdr_raw.so
+odm/lib64/libarcsoft_turbo_hdr_raw_front.so
+odm/lib64/libarcsoft_turbo_raw.so
+odm/lib64/libarcsoft_ultra_high_dynamic_range.so
+odm/lib64/libarcsoft_videoautozoom.so;FIX_SONAME
+odm/lib64/libc++_shared.so
+odm/lib64/libcalculator.so
+odm/lib64/libcalculator_htp.so
+odm/lib64/libcreateFDCLitecachebin.so
+odm/lib64/libcreateFDCcachebin.so
+odm/lib64/libcreatebin.so
+odm/lib64/libcvface_api.so
+odm/lib64/libdualcam_optical_zoom_control.so
+odm/lib64/libdualcam_video_optical_zoom.so
+odm/lib64/libeffect_custom.so
+odm/lib64/libexif-jpeg-aps.so
+odm/lib64/libextendfile.so
+odm/lib64/libextensionlayer.so
+odm/lib64/libfovctrl.so
+odm/lib64/libfuai_vendor.so
+odm/lib64/libhwconfigurationutil.so
+odm/lib64/libhybridraw.so
+odm/lib64/libhybridsr_datas.so
+odm/lib64/libhybridsr_tuningparams.so
+odm/lib64/libhyperlapse.so
+odm/lib64/libiceainr.so
+odm/lib64/libimgClarityEvaluate.so
+odm/lib64/libmpbase.so
+odm/lib64/libmsnativefilter.so
+odm/lib64/libmvgcommon.so
+odm/lib64/libnpu.so
+odm/lib64/libocce3a.so
+odm/lib64/liboemconfigurationutil.so
+odm/lib64/liboplusblur_capture_api.so
+odm/lib64/libosie_process.so
+odm/lib64/libosie_stub.so
+odm/lib64/libpdCustomParamParser.so
+odm/lib64/libpngwrapper.so
+odm/lib64/libportrait_repair_qnn.so
+odm/lib64/libremosaic_wrapper.so
+odm/lib64/libroi.so
+odm/lib64/libsat.so
+odm/lib64/libsaveshaderbin.so
+odm/lib64/libsharebuffer.so
+odm/lib64/libsharebuffer_impl.so
+odm/lib64/libsnpe_loader.so
+odm/lib64/libstblur_api.so
+odm/lib64/libstblur_capture_api.so
+odm/lib64/libstface_datas.so
+odm/lib64/libstface_fd_api.so
+odm/lib64/libstfd_mobile_api.so
+odm/lib64/libtensorflowlite_oplus.so
+odm/lib64/libthirdcapability.so
+odm/lib64/libtrace.so
+odm/lib64/libtriplecam_image_optical_zoom.so
+odm/lib64/libtriplecam_optical_zoom_control.so
+odm/lib64/libtriplecam_video_optical_zoom.so
+odm/lib64/libui.so:vendor/lib64/libui-oplus.so;FIX_SONAME
+odm/lib64/libvega_common.so
+odm/lib64/libvega_face.so
+odm/lib64/libwatermark_photo.so
+odm/lib64/libwrapper_te.so
+odm/lib64/libyuv2.so
+odm/lib64/libyuvwrapper.so
+odm/lib64/libzlib.so
+odm/lib64/vendor.oplus.hardware.camera_rfi-V1-service-impl.so
+odm/lib64/vendor.oplus.hardware.sendextcamcmd-V1-service-impl.so
+vendor/lib64/libhwconfigurationutil.so;MODULE_SUFFIX=_vendor
+vendor/lib64/libiccprofile.so
+vendor/lib64/vendor.oplus.hardware.camera.aon-service-impl.so
+vendor/lib64/vendor.oplus.hardware.cammidasservice@1.0.so
+
+# Camera components
+odm/lib64/camera/components/com.oplus.node.mvgsat.so;DISABLE_DEPS
+odm/lib64/camera/components/com.oplus.node.preview.so
+odm/lib64/camera/components/com.oplus.node.sstabdefer.so
+odm/lib64/camera/components/com.oplus.node.sstabgme.so
+odm/lib64/camera/components/com.oplus.node.sstabphoto.so;DISABLE_DEPS
+odm/lib64/camera/components/com.oplus.node.sstabrealt.so
+odm/lib64/camera/com.qti.sensor.imx581.so
+odm/lib64/camera/com.qti.sensor.imx615.so
+odm/lib64/camera/com.qti.sensor.imx888.so
+odm/lib64/camera/com.qti.sensor.lyt808.so
+odm/lib64/camera/com.qti.sensor.ov64b40_tele.so
+vendor/lib64/camera/components/com.arcsoft.node.smooth_transition.so
+vendor/lib64/camera/components/com.qti.eisv2.so
+vendor/lib64/camera/components/com.qti.eisv3.so
+vendor/lib64/camera/components/com.qti.hvx.addconstant.so
+vendor/lib64/camera/components/com.qti.hvx.binning.so
+vendor/lib64/camera/components/com.qti.hwcfg.bps.so
+vendor/lib64/camera/components/com.qti.hwcfg.ife.so
+vendor/lib64/camera/components/com.qti.hwcfg.ipe.so
+vendor/lib64/camera/components/com.qti.hwcfg.tfe.so
+vendor/lib64/camera/components/com.qti.node.afbfusion.so
+vendor/lib64/camera/components/com.qti.node.aon.so
+vendor/lib64/camera/components/com.qti.node.customhwnode.so
+vendor/lib64/camera/components/com.qti.node.depth.so
+vendor/lib64/camera/components/com.qti.node.depthprovider.so
+vendor/lib64/camera/components/com.qti.node.dewarp.so;DISABLE_DEPS
+vendor/lib64/camera/components/com.qti.node.dummydepth.so
+vendor/lib64/camera/components/com.qti.node.dummyrtb.so
+vendor/lib64/camera/components/com.qti.node.dummysat.so
+vendor/lib64/camera/components/com.qti.node.eisv2.so
+vendor/lib64/camera/components/com.qti.node.eisv3.so
+vendor/lib64/camera/components/com.qti.node.evadepth.so
+vendor/lib64/camera/components/com.qti.node.evs.so
+vendor/lib64/camera/components/com.qti.node.fcv.so
+vendor/lib64/camera/components/com.qti.node.formatconversion.so
+vendor/lib64/camera/components/com.qti.node.gme.so
+vendor/lib64/camera/components/com.qti.node.gpu.so
+vendor/lib64/camera/components/com.qti.node.gyrornn.so
+vendor/lib64/camera/components/com.qti.node.hdr10pgen.so
+vendor/lib64/camera/components/com.qti.node.hdr10phist.so
+vendor/lib64/camera/components/com.qti.node.itofpreprocess.so
+vendor/lib64/camera/components/com.qti.node.memcpy.so
+vendor/lib64/camera/components/com.qti.node.ml.so
+vendor/lib64/camera/components/com.qti.node.mlinference.so
+vendor/lib64/camera/components/com.qti.node.muxer.so
+vendor/lib64/camera/components/com.qti.node.remosaic.so
+vendor/lib64/camera/components/com.qti.node.seg.so
+vendor/lib64/camera/components/com.qti.node.stich.so
+vendor/lib64/camera/components/com.qti.node.swaidenoiser.so
+vendor/lib64/camera/components/com.qti.node.swbestats.so
+vendor/lib64/camera/components/com.qti.node.swcac.so
+vendor/lib64/camera/components/com.qti.node.swec.so
+vendor/lib64/camera/components/com.qti.node.swfusion.so
+vendor/lib64/camera/components/com.qti.node.swhme.so
+vendor/lib64/camera/components/com.qti.node.swlsc.so
+vendor/lib64/camera/components/com.qti.node.swmctf.so
+vendor/lib64/camera/components/com.qti.node.swpdpc.so
+vendor/lib64/camera/components/com.qti.node.swpnc.so
+vendor/lib64/camera/components/com.qti.node.swpreprocess.so
+vendor/lib64/camera/components/com.qti.node.swregistration.so
+vendor/lib64/camera/components/com.qti.node.swvrt.so
+vendor/lib64/camera/components/com.qti.stats.aec.so
+vendor/lib64/camera/components/com.qti.stats.aecwrapper.so
+vendor/lib64/camera/components/com.qti.stats.aecxcore.so
+vendor/lib64/camera/components/com.qti.stats.af.so
+vendor/lib64/camera/components/com.qti.stats.afc.so
+vendor/lib64/camera/components/com.qti.stats.afd.so
+vendor/lib64/camera/components/com.qti.stats.afwrapper.so
+vendor/lib64/camera/components/com.qti.stats.asd.so
+vendor/lib64/camera/components/com.qti.stats.awb.so
+vendor/lib64/camera/components/com.qti.stats.awbr.so
+vendor/lib64/camera/components/com.qti.stats.awbwrapper.so
+vendor/lib64/camera/components/com.qti.stats.cnndriver.so
+vendor/lib64/camera/components/com.qti.stats.haf.so
+vendor/lib64/camera/components/com.qti.stats.hafoverride.so
+vendor/lib64/camera/components/com.qti.stats.localhistogram.so
+vendor/lib64/camera/components/com.qti.stats.pdlib.so
+vendor/lib64/camera/components/com.qti.stats.pdlibsony.so
+vendor/lib64/camera/components/com.qti.stats.pdlibwrapper.so
+vendor/lib64/camera/components/com.qti.stats.roimixer.so
+vendor/lib64/camera/components/com.qti.stats.roimixerlib.so
+vendor/lib64/camera/components/com.qti.stats.statsgenerator.so
+vendor/lib64/camera/components/com.qti.stats.tracker.so
+vendor/lib64/camera/components/com.qtistatic.stats.aec.so
+vendor/lib64/camera/components/com.qtistatic.stats.af.so
+vendor/lib64/camera/components/com.qtistatic.stats.awb.so
+vendor/lib64/camera/components/com.qtistatic.stats.pdlib.so
+vendor/lib64/camera/components/libcamxevainterface.so
+vendor/lib64/camera/components/libdepthmapwrapper.so
+vendor/lib64/camera/components/libdepthmapwrapper_itof.so
+vendor/lib64/camera/components/libdepthmapwrapper_secure.so
+vendor/lib64/camera/com.qti.eeprom.gt24p128c2csli_imx766.so
+vendor/lib64/camera/com.qti.eeprom.gt24p128e2csli_s5kjn1.so
+vendor/lib64/camera/com.qti.eeprom.irs2381c_polar.so
+vendor/lib64/camera/com.qti.eeprom.truly_cmb433.so
+vendor/lib64/camera/com.qti.ois.bu63169gwz.so
+vendor/lib64/camera/com.qti.ois.dw9784.so
+vendor/lib64/camera/com.qti.sensor.imx362.so
+vendor/lib64/camera/com.qti.sensor.imx363.so
+vendor/lib64/camera/com.qti.sensor.imx376.so
+vendor/lib64/camera/com.qti.sensor.imx386.so
+vendor/lib64/camera/com.qti.sensor.imx476.so
+vendor/lib64/camera/com.qti.sensor.imx481.so
+vendor/lib64/camera/com.qti.sensor.imx519.so
+vendor/lib64/camera/com.qti.sensor.imx563.so
+vendor/lib64/camera/com.qti.sensor.imx576.so
+vendor/lib64/camera/com.qti.sensor.imx586.so
+vendor/lib64/camera/com.qti.sensor.imx588.so
+vendor/lib64/camera/com.qti.sensor.imx686.so
+vendor/lib64/camera/com.qti.sensor.imx688.so
+vendor/lib64/camera/com.qti.sensor.imx766.so
+vendor/lib64/camera/com.qti.sensor.lyt808.so;MODULE_SUFFIX=_vendor
+vendor/lib64/camera/com.qti.sensor.max7366_6dof.so
+vendor/lib64/camera/com.qti.sensor.max7366_eyetrack.so
+vendor/lib64/camera/com.qti.sensor.max7366_ov6211.so
+vendor/lib64/camera/com.qti.sensor.max7366_ov9282.so
+vendor/lib64/camera/com.qti.sensor.ov13855.so
+vendor/lib64/camera/com.qti.sensor.ov64b40.so
+vendor/lib64/camera/com.qti.sensor.ov7251.so
+vendor/lib64/camera/com.qti.sensor.s5k2l7.so
+vendor/lib64/camera/com.qti.sensor.s5k2x5sp.so
+vendor/lib64/camera/com.qti.sensor.s5k33dxx.so
+vendor/lib64/camera/com.qti.sensor.s5k3m5.so
+vendor/lib64/camera/com.qti.sensor.s5k3p9.so
+vendor/lib64/camera/com.qti.sensor.s5k4h7.so
+vendor/lib64/camera/com.qti.sensor.s5k5e9yu05.so
+vendor/lib64/camera/com.qti.sensor.s5k5e9yx04.so
+vendor/lib64/camera/com.qti.sensor.s5khp1s.so
+vendor/lib64/camera/com.qti.sensor.s5kjd1sp.so
+vendor/lib64/camera/com.qti.sensor.s5kjn1.so
+
+# Camera configs
+odm/etc/camera/config/camera_unit_config
+odm/etc/camera/config/camera_unit_feature_config.protobuf
+odm/etc/camera/config/imx581
+odm/etc/camera/config/imx615
+odm/etc/camera/config/lyt808
+odm/etc/camera/config/oplus_camera_algo_switch_config
+odm/etc/camera/config/oplus_camera_algo_traversal_config.json
+odm/etc/camera/config/oplus_camera_aps_config
+odm/etc/camera/config/oplus_camera_config
+odm/etc/camera/config/oplus_camera_preview_decision_config.json
+odm/etc/camera/config/oplus_preview_decision_params.json
+odm/etc/camera/config/ov64b40_tele
+odm/etc/camera/config/quick_visibility_white_list
+odm/etc/camera/config/video_beauty_default_config
+odm/etc/camera/dng/ColorMatrix1_imx581.txt
+odm/etc/camera/dng/ColorMatrix1_lyt808.txt
+odm/etc/camera/dng/ColorMatrix1_ov64b40_tele.txt
+odm/etc/camera/dng/ColorMatrix2_imx581.txt
+odm/etc/camera/dng/ColorMatrix2_lyt808.txt
+odm/etc/camera/dng/ColorMatrix2_ov64b40_tele.txt
+odm/etc/camera/dng/D28HUESATMap_imx581.txt
+odm/etc/camera/dng/D28HUESATMap_lyt808.txt
+odm/etc/camera/dng/D28HUESATMap_ov64b40_tele.txt
+odm/etc/camera/dng/D65HUESATMap_imx581.txt
+odm/etc/camera/dng/D65HUESATMap_lyt808.txt
+odm/etc/camera/dng/D65HUESATMap_ov64b40_tele.txt
+odm/etc/camera/dng/ToneCurve_imx581.txt
+odm/etc/camera/dng/ToneCurve_lyt808.txt
+odm/etc/camera/dng/ToneCurve_ov64b40_tele.txt
+odm/etc/camera/AiFace.json
+odm/etc/camera/CameraHWConfiguration.config
+odm/etc/camera/CameraOemConfiguration.config
+odm/etc/camera/FaceRestoreConfig.json
+odm/etc/camera/camera_engmode.xml
+odm/etc/camera/capture_bokeh_params.json
+odm/etc/camera/capture_lutportrait_params.json
+odm/etc/camera/capture_neonportrait_params.json
+odm/etc/camera/fwk_config.json
+odm/etc/camera/mvg_sat_config.json
+odm/etc/camera/self_ois.ocfg
+odm/etc/camera/selfbokehParam.json
+odm/etc/camera/settings_fdc.txt
+odm/etc/camera/settings_fdc_lite.txt
+odm/lib64/camera/revision.txt
+
+# Camera data
 odm/etc/camera/anc/fusion_model
 odm/etc/camera/anc/fusion_model_post
 odm/etc/camera/ancbokehseg/anc_cl_kernel.cache
@@ -373,35 +834,6 @@ odm/etc/camera/cfr_bin/CFR_OPlus_EF017_UW_snapshot.bin
 odm/etc/camera/cfr_bin/CFR_imx581.bin
 odm/etc/camera/cfr_bin/CFR_lyt808.bin
 odm/etc/camera/cfr_bin/CFR_ov64b40_tele.bin
-odm/etc/camera/config/camera_unit_config
-odm/etc/camera/config/camera_unit_feature_config.protobuf
-odm/etc/camera/config/imx581
-odm/etc/camera/config/imx615
-odm/etc/camera/config/lyt808
-odm/etc/camera/config/oplus_camera_algo_switch_config
-odm/etc/camera/config/oplus_camera_algo_traversal_config.json
-odm/etc/camera/config/oplus_camera_aps_config
-odm/etc/camera/config/oplus_camera_config
-odm/etc/camera/config/oplus_camera_preview_decision_config.json
-odm/etc/camera/config/oplus_preview_decision_params.json
-odm/etc/camera/config/ov64b40_tele
-odm/etc/camera/config/quick_visibility_white_list
-odm/etc/camera/config/video_beauty_default_config
-odm/etc/camera/dng/ColorMatrix1_imx581.txt
-odm/etc/camera/dng/ColorMatrix1_lyt808.txt
-odm/etc/camera/dng/ColorMatrix1_ov64b40_tele.txt
-odm/etc/camera/dng/ColorMatrix2_imx581.txt
-odm/etc/camera/dng/ColorMatrix2_lyt808.txt
-odm/etc/camera/dng/ColorMatrix2_ov64b40_tele.txt
-odm/etc/camera/dng/D28HUESATMap_imx581.txt
-odm/etc/camera/dng/D28HUESATMap_lyt808.txt
-odm/etc/camera/dng/D28HUESATMap_ov64b40_tele.txt
-odm/etc/camera/dng/D65HUESATMap_imx581.txt
-odm/etc/camera/dng/D65HUESATMap_lyt808.txt
-odm/etc/camera/dng/D65HUESATMap_ov64b40_tele.txt
-odm/etc/camera/dng/ToneCurve_imx581.txt
-odm/etc/camera/dng/ToneCurve_lyt808.txt
-odm/etc/camera/dng/ToneCurve_ov64b40_tele.txt
 odm/etc/camera/fb_model/000.png
 odm/etc/camera/fb_model/000_pre.bin
 odm/etc/camera/fb_model/000_pre.png
@@ -1454,10 +1886,6 @@ odm/etc/camera/tonemap/tonemap_lut_6
 odm/etc/camera/tonemap/tonemap_lut_7
 odm/etc/camera/tonemap/tonemap_lut_8
 odm/etc/camera/tonemap/tonemap_lut_9
-odm/etc/camera/AiFace.json
-odm/etc/camera/CameraHWConfiguration.config
-odm/etc/camera/CameraOemConfiguration.config
-odm/etc/camera/FaceRestoreConfig.json
 odm/etc/camera/M_FaceAttribute_RGB.model
 odm/etc/camera/Vega_Attribute_Face_RGB.model
 odm/etc/camera/Vega_Detect_FaceAnimal_Gray.model
@@ -1466,10 +1894,6 @@ odm/etc/camera/aiboost_qnn_htp2.7.2_16382673562495086299.bin
 odm/etc/camera/aiboost_qnn_htp2.7.2_828413902960689361.bin
 odm/etc/camera/anc_cl_kernel.cache
 odm/etc/camera/anc_cl_kernel_ins.cache
-odm/etc/camera/camera_engmode.xml
-odm/etc/camera/capture_bokeh_params.json
-odm/etc/camera/capture_lutportrait_params.json
-odm/etc/camera/capture_neonportrait_params.json
 odm/etc/camera/distortionParams.bin
 odm/etc/camera/eeprom_ov64b40_sem1217s.bin
 odm/etc/camera/eis_camera.vcfg
@@ -1477,40 +1901,23 @@ odm/etc/camera/facesr_hd_composite_ff_ref_4.3.19_qcom8650_qnn_segqnn_qualitybin.
 odm/etc/camera/fb_default
 odm/etc/camera/fdc_cl.cache
 odm/etc/camera/fdc_lite_cl.cache
-odm/etc/camera/fwk_config.json
 odm/etc/camera/gasryuv_1.2_wp.model
 odm/etc/camera/gm_tcs3449_golden
 odm/etc/camera/libiceainr_model.dlc
 odm/etc/camera/main_inv_mapxy_33x25.bin
 odm/etc/camera/main_mapxy_33x25.bin
-odm/etc/camera/media_profiles.xml
 odm/etc/camera/model_fdc.data
 odm/etc/camera/mtStereoParams.bin
-odm/etc/camera/mvg_sat_config.json
 odm/etc/camera/mwStereoParams.bin
 odm/etc/camera/neon_yuv_LUT_64.bin
 odm/etc/camera/oplus_eis_camera.vcfg
 odm/etc/camera/qnn_binary_9052758122668408981.bin
-odm/etc/camera/self_ois.ocfg
-odm/etc/camera/selfbokehParam.json
 odm/etc/camera/selfbokehmodel.bin
-odm/etc/camera/settings_fdc.txt
-odm/etc/camera/settings_fdc_lite.txt
 odm/etc/camera/tele_inv_mapxy_33x25.bin
 odm/etc/camera/tele_mapxy_33x25.bin
 odm/etc/camera/text_enhance_yuv_v1.tflite
 odm/etc/camera/wide_inv_padding_mapxy_33x25.bin
 odm/etc/camera/wide_padding_mapxy_33x25.bin
-odm/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc
-odm/etc/vintf/manifest/manifest_oplus_camera_rfi.xml
-odm/etc/vintf/manifest/manifest_oplus_cammidasservice_aidl.xml
-odm/etc/vintf/manifest/manifest_oplus_sendextcamcmd.xml
-odm/lib64/camera/components/com.oplus.node.mvgsat.so;DISABLE_DEPS
-odm/lib64/camera/components/com.oplus.node.preview.so
-odm/lib64/camera/components/com.oplus.node.sstabdefer.so
-odm/lib64/camera/components/com.oplus.node.sstabgme.so
-odm/lib64/camera/components/com.oplus.node.sstabphoto.so;DISABLE_DEPS
-odm/lib64/camera/components/com.oplus.node.sstabrealt.so
 odm/lib64/camera/awb_parameter_default.bin
 odm/lib64/camera/awb_parameter_qtech_imx581_wide.bin
 odm/lib64/camera/awb_parameter_qtech_imx615_front.bin
@@ -1519,11 +1926,6 @@ odm/lib64/camera/awb_parameter_qtech_ov32c.bin
 odm/lib64/camera/awb_parameter_qtech_ov32c_sub.bin
 odm/lib64/camera/awb_parameter_sunny_imx888_main.bin
 odm/lib64/camera/awb_parameter_sunny_ov64b40_tele.bin
-odm/lib64/camera/com.qti.sensor.imx581.so
-odm/lib64/camera/com.qti.sensor.imx615.so
-odm/lib64/camera/com.qti.sensor.imx888.so
-odm/lib64/camera/com.qti.sensor.lyt808.so
-odm/lib64/camera/com.qti.sensor.ov64b40_tele.so
 odm/lib64/camera/com.qti.sensormodule.qtech_imx581.bin
 odm/lib64/camera/com.qti.sensormodule.qtech_imx615.bin
 odm/lib64/camera/com.qti.sensormodule.qtech_imx615_Fab2.bin
@@ -1547,285 +1949,6 @@ odm/lib64/camera/libafCustomParam_Cam3.bin
 odm/lib64/camera/libpdCustomParam_Cam0.bin
 odm/lib64/camera/libpdCustomParam_Cam2.bin
 odm/lib64/camera/libpdCustomParam_Cam3.bin
-odm/lib64/camera/revision.txt
-odm/lib64/hw/camera.oemlayer.so
-odm/lib64/lib2DSlender.so
-odm/lib64/libAF.so
-odm/lib64/libAIEngine.so
-odm/lib64/libAlgoInterface.so
-odm/lib64/libAlgoProcess.so
-odm/lib64/libAncFilter.so
-odm/lib64/libAncHumVideoBase.so
-odm/lib64/libAncHumanDoubleExposure.so
-odm/lib64/libAncHumanSegFigureFusion.so
-odm/lib64/libAncSegBaseSdk.so
-odm/lib64/libAncSegMultiSdk.so
-odm/lib64/libAncSegmentSdk.so
-odm/lib64/libBasicTonePhoto.so
-odm/lib64/libBokehPre.so
-odm/lib64/libCNamaSDK_vendor.so
-odm/lib64/libCOppLceTonemapAPI.so
-odm/lib64/libCS.so
-odm/lib64/libCaptureBokeh.so
-odm/lib64/libDeVIS.so
-odm/lib64/libEIS.so
-odm/lib64/libEISLive.so
-odm/lib64/libFDClite.so
-odm/lib64/libFaceBeautyCap.so
-odm/lib64/libFaceBeautyJni.so
-odm/lib64/libFaceBeautyPICap.so
-odm/lib64/libFaceBeautyPre.so
-odm/lib64/libFaceDistortionCorrection.so
-odm/lib64/libFilterWrapper.so
-odm/lib64/libHDRDetection.so
-odm/lib64/libHIS.so
-odm/lib64/libImageWarpMask.so;FIX_SONAME
-odm/lib64/libNamaWrapper.so
-odm/lib64/libODNN.so
-odm/lib64/libOGLManager.so
-odm/lib64/libOPAlgoCamAIBeautyBodyDetection.so
-odm/lib64/libOPAlgoCamAiBeautyEyeRetouchCn.so
-odm/lib64/libOPAlgoCamAiBeautyFaceRetouchCn.so
-odm/lib64/libOPAlgoCamAiUnifySkin.so
-odm/lib64/libOPAlgoCamFaceBeautyCap.so
-odm/lib64/libOPAlgoCamFaceRestore.so
-odm/lib64/libOPAlgoCamHybridRaw.so
-odm/lib64/libOPAlgoCamSinglePortrait.so
-odm/lib64/libOPLUSMotionDetection.so
-odm/lib64/libOplusPDCore.so
-odm/lib64/libOpo_awb.so
-odm/lib64/libPerfectColor.so
-odm/lib64/libPerfectlyClearCruxOpt.so
-odm/lib64/libPlatformValidatorShared.so
-odm/lib64/libPolarrRender.so
-odm/lib64/libPreviewDecisionOld.so
-odm/lib64/libRedeyeReduce.so
-odm/lib64/libSNPE.so
-odm/lib64/libSnpeHta.so;FIX_SONAME
-odm/lib64/libSnpeHtpPrepare.so
-odm/lib64/libSnpeHtpV75Stub.so
-odm/lib64/libSuperRaw.so
-odm/lib64/libSuperTextWrapper.so
-odm/lib64/libSwYokinScale.so
-odm/lib64/libUpScale.so
-odm/lib64/libVDBayerHDR.so
-odm/lib64/libVDBlurless.so;FIX_SONAME
-odm/lib64/libVDExternal.so
-odm/lib64/libVDSuperPhotoAPI.so;FIX_SONAME
-odm/lib64/libWaterMark.so
-odm/lib64/libXDocProcessSDK.so
-odm/lib64/libYTCommon.so
-odm/lib64/lib_geofencing.so
-odm/lib64/lib_rectify.so
-odm/lib64/libaecCustom.so
-odm/lib64/libaecCustomParamParser.so
-odm/lib64/libafCustomParamParser.so
-odm/lib64/libaideblur.so
-odm/lib64/libaisal.so
-odm/lib64/libaisd.so
-odm/lib64/libaiseg.so
-odm/lib64/libaisr.so
-odm/lib64/libalCFR.so
-odm/lib64/libalog.so
-odm/lib64/libancbase_rt_fusion.so;FIX_SONAME
-odm/lib64/libancbase_segbase.so
-odm/lib64/libancbase_segment.so
-odm/lib64/libancbase_segmulti.so
-odm/lib64/libapsexif.so
-odm/lib64/libapsjpeg.so
-odm/lib64/libapspng.so
-odm/lib64/libapsultrahdr.so
-odm/lib64/libapsyuv.so
-odm/lib64/libarc.fusion.so
-odm/lib64/libarc.ion.so
-odm/lib64/libarcsoft_ai_moon.so
-odm/lib64/libarcsoft_distortion_correction.so
-odm/lib64/libarcsoft_dual_sat.so
-odm/lib64/libarcsoft_dual_zoomtranslator.so
-odm/lib64/libarcsoft_dualcam_bokeh_api.so
-odm/lib64/libarcsoft_dualcam_refocus_left.so
-odm/lib64/libarcsoft_dualcam_refocus_preview.so
-odm/lib64/libarcsoft_dualcam_refocus_uw.so
-odm/lib64/libarcsoft_hdr_couple_api.so
-odm/lib64/libarcsoft_hdr_denoise_api.so
-odm/lib64/libarcsoft_high_dynamic_range.so
-odm/lib64/libarcsoft_high_dynamic_range_couple.so
-odm/lib64/libarcsoft_high_dynamic_range_couple_v4.so
-odm/lib64/libarcsoft_high_dynamic_range_v4.so
-odm/lib64/libarcsoft_lensstaindetection.so
-odm/lib64/libarcsoft_long_exposure_capture.so;FIX_SONAME
-odm/lib64/libarcsoft_long_exposure_preview.so;FIX_SONAME
-odm/lib64/libarcsoft_low_light_hdr.so
-odm/lib64/libarcsoft_merge_hdr_denoise_api.so
-odm/lib64/libarcsoft_preview_antibanding.so
-odm/lib64/libarcsoft_qnnhtp.so
-odm/lib64/libarcsoft_quad_sr_grf.so
-odm/lib64/libarcsoft_quad_super_resolution_raw.so
-odm/lib64/libarcsoft_quad_super_resolution_raw_func.so
-odm/lib64/libarcsoft_scbokeh_video.so
-odm/lib64/libarcsoft_smart_denoise.so
-odm/lib64/libarcsoft_smart_denoise_v4.so
-odm/lib64/libarcsoft_tfm.so
-odm/lib64/libarcsoft_triple_sat.so
-odm/lib64/libarcsoft_triple_zoomtranslator.so
-odm/lib64/libarcsoft_turbo_fusion_raw_portrait_super_night.so
-odm/lib64/libarcsoft_turbo_fusion_raw_super_night.so
-odm/lib64/libarcsoft_turbo_hdr_grf.so
-odm/lib64/libarcsoft_turbo_hdr_raw.so
-odm/lib64/libarcsoft_turbo_hdr_raw_front.so
-odm/lib64/libarcsoft_turbo_raw.so
-odm/lib64/libarcsoft_ultra_high_dynamic_range.so
-odm/lib64/libarcsoft_videoautozoom.so;FIX_SONAME
-odm/lib64/libc++_shared.so
-odm/lib64/libcalculator.so
-odm/lib64/libcalculator_htp.so
-odm/lib64/libcreateFDCLitecachebin.so
-odm/lib64/libcreateFDCcachebin.so
-odm/lib64/libcreatebin.so
-odm/lib64/libcvface_api.so
-odm/lib64/libdualcam_optical_zoom_control.so
-odm/lib64/libdualcam_video_optical_zoom.so
-odm/lib64/libeffect_custom.so
-odm/lib64/libexif-jpeg-aps.so
-odm/lib64/libextendfile.so
-odm/lib64/libextensionlayer.so
-odm/lib64/libfovctrl.so
-odm/lib64/libfuai_vendor.so
-odm/lib64/libhwconfigurationutil.so
-odm/lib64/libhybridraw.so
-odm/lib64/libhybridsr_datas.so
-odm/lib64/libhybridsr_tuningparams.so
-odm/lib64/libhyperlapse.so
-odm/lib64/libiceainr.so
-odm/lib64/libimgClarityEvaluate.so
-odm/lib64/libmpbase.so
-odm/lib64/libmsnativefilter.so
-odm/lib64/libmvgcommon.so
-odm/lib64/libnpu.so
-odm/lib64/libocce3a.so
-odm/lib64/liboemconfigurationutil.so
-odm/lib64/liboplusblur_capture_api.so
-odm/lib64/libosie_process.so
-odm/lib64/libosie_stub.so
-odm/lib64/libpdCustomParamParser.so
-odm/lib64/libpngwrapper.so
-odm/lib64/libportrait_repair_qnn.so
-odm/lib64/libqsh.utils.so
-odm/lib64/libremosaic_wrapper.so
-odm/lib64/libroi.so
-odm/lib64/libsat.so
-odm/lib64/libsaveshaderbin.so
-odm/lib64/libsharebuffer.so
-odm/lib64/libsharebuffer_impl.so
-odm/lib64/libsnpe_loader.so
-odm/lib64/libstblur_api.so
-odm/lib64/libstblur_capture_api.so
-odm/lib64/libstface_datas.so
-odm/lib64/libstface_fd_api.so
-odm/lib64/libstfd_mobile_api.so
-odm/lib64/libtensorflowlite_oplus.so
-odm/lib64/libtfavib.so
-odm/lib64/libthirdcapability.so
-odm/lib64/libtrace.so
-odm/lib64/libtriplecam_image_optical_zoom.so
-odm/lib64/libtriplecam_optical_zoom_control.so
-odm/lib64/libtriplecam_video_optical_zoom.so
-odm/lib64/libui.so:vendor/lib64/libui-oplus.so;FIX_SONAME
-odm/lib64/libvega_common.so
-odm/lib64/libvega_face.so
-odm/lib64/libwatermark_photo.so
-odm/lib64/libwrapper_te.so
-odm/lib64/libyuv2.so
-odm/lib64/libyuvwrapper.so
-odm/lib64/libzlib.so
-odm/lib64/vendor.oplus.hardware.camera_rfi-V1-service-impl.so
-odm/lib64/vendor.oplus.hardware.sendextcamcmd-V1-service-impl.so
-vendor/bin/hw/vendor.qti.camera.provider-service_64
-vendor/etc/init/vendor.qti.camera.provider-service_64.rc
-vendor/etc/vintf/manifest/vendor.qti.camera.aon-impl.xml
-vendor/etc/vintf/manifest/vendor.qti.camera.offlinecamera-impl.xml
-vendor/etc/vintf/manifest/vendor.qti.camera.postproc-impl.xml
-vendor/etc/vintf/manifest/vendor.qti.camera.provider.xml
-vendor/lib64/camera/components/com.arcsoft.node.smooth_transition.so
-vendor/lib64/camera/components/com.qti.eisv2.so
-vendor/lib64/camera/components/com.qti.eisv3.so
-vendor/lib64/camera/components/com.qti.hvx.addconstant.so
-vendor/lib64/camera/components/com.qti.hvx.binning.so
-vendor/lib64/camera/components/com.qti.hwcfg.bps.so
-vendor/lib64/camera/components/com.qti.hwcfg.ife.so
-vendor/lib64/camera/components/com.qti.hwcfg.ipe.so
-vendor/lib64/camera/components/com.qti.hwcfg.tfe.so
-vendor/lib64/camera/components/com.qti.node.afbfusion.so
-vendor/lib64/camera/components/com.qti.node.aon.so
-vendor/lib64/camera/components/com.qti.node.customhwnode.so
-vendor/lib64/camera/components/com.qti.node.depth.so
-vendor/lib64/camera/components/com.qti.node.depthprovider.so
-vendor/lib64/camera/components/com.qti.node.dewarp.so;DISABLE_DEPS
-vendor/lib64/camera/components/com.qti.node.dummydepth.so
-vendor/lib64/camera/components/com.qti.node.dummyrtb.so
-vendor/lib64/camera/components/com.qti.node.dummysat.so
-vendor/lib64/camera/components/com.qti.node.eisv2.so
-vendor/lib64/camera/components/com.qti.node.eisv3.so
-vendor/lib64/camera/components/com.qti.node.evadepth.so
-vendor/lib64/camera/components/com.qti.node.evs.so
-vendor/lib64/camera/components/com.qti.node.fcv.so
-vendor/lib64/camera/components/com.qti.node.formatconversion.so
-vendor/lib64/camera/components/com.qti.node.gme.so
-vendor/lib64/camera/components/com.qti.node.gpu.so
-vendor/lib64/camera/components/com.qti.node.gyrornn.so
-vendor/lib64/camera/components/com.qti.node.hdr10pgen.so
-vendor/lib64/camera/components/com.qti.node.hdr10phist.so
-vendor/lib64/camera/components/com.qti.node.itofpreprocess.so
-vendor/lib64/camera/components/com.qti.node.memcpy.so
-vendor/lib64/camera/components/com.qti.node.ml.so
-vendor/lib64/camera/components/com.qti.node.mlinference.so
-vendor/lib64/camera/components/com.qti.node.muxer.so
-vendor/lib64/camera/components/com.qti.node.remosaic.so
-vendor/lib64/camera/components/com.qti.node.seg.so
-vendor/lib64/camera/components/com.qti.node.stich.so
-vendor/lib64/camera/components/com.qti.node.swaidenoiser.so
-vendor/lib64/camera/components/com.qti.node.swbestats.so
-vendor/lib64/camera/components/com.qti.node.swcac.so
-vendor/lib64/camera/components/com.qti.node.swec.so
-vendor/lib64/camera/components/com.qti.node.swfusion.so
-vendor/lib64/camera/components/com.qti.node.swhme.so
-vendor/lib64/camera/components/com.qti.node.swlsc.so
-vendor/lib64/camera/components/com.qti.node.swmctf.so
-vendor/lib64/camera/components/com.qti.node.swpdpc.so
-vendor/lib64/camera/components/com.qti.node.swpnc.so
-vendor/lib64/camera/components/com.qti.node.swpreprocess.so
-vendor/lib64/camera/components/com.qti.node.swregistration.so
-vendor/lib64/camera/components/com.qti.node.swvrt.so
-vendor/lib64/camera/components/com.qti.stats.aec.so
-vendor/lib64/camera/components/com.qti.stats.aecwrapper.so
-vendor/lib64/camera/components/com.qti.stats.aecxcore.so
-vendor/lib64/camera/components/com.qti.stats.af.so
-vendor/lib64/camera/components/com.qti.stats.afc.so
-vendor/lib64/camera/components/com.qti.stats.afd.so
-vendor/lib64/camera/components/com.qti.stats.afwrapper.so
-vendor/lib64/camera/components/com.qti.stats.asd.so
-vendor/lib64/camera/components/com.qti.stats.awb.so
-vendor/lib64/camera/components/com.qti.stats.awbr.so
-vendor/lib64/camera/components/com.qti.stats.awbwrapper.so
-vendor/lib64/camera/components/com.qti.stats.cnndriver.so
-vendor/lib64/camera/components/com.qti.stats.haf.so
-vendor/lib64/camera/components/com.qti.stats.hafoverride.so
-vendor/lib64/camera/components/com.qti.stats.localhistogram.so
-vendor/lib64/camera/components/com.qti.stats.pdlib.so
-vendor/lib64/camera/components/com.qti.stats.pdlibsony.so
-vendor/lib64/camera/components/com.qti.stats.pdlibwrapper.so
-vendor/lib64/camera/components/com.qti.stats.roimixer.so
-vendor/lib64/camera/components/com.qti.stats.roimixerlib.so
-vendor/lib64/camera/components/com.qti.stats.statsgenerator.so
-vendor/lib64/camera/components/com.qti.stats.tracker.so
-vendor/lib64/camera/components/com.qtistatic.stats.aec.so
-vendor/lib64/camera/components/com.qtistatic.stats.af.so
-vendor/lib64/camera/components/com.qtistatic.stats.awb.so
-vendor/lib64/camera/components/com.qtistatic.stats.pdlib.so
-vendor/lib64/camera/components/libcamxevainterface.so
-vendor/lib64/camera/components/libdepthmapwrapper.so
-vendor/lib64/camera/components/libdepthmapwrapper_itof.so
-vendor/lib64/camera/components/libdepthmapwrapper_secure.so
 vendor/lib64/camera/arcsoft_calibration_uw.bin
 vendor/lib64/camera/arcsoft_calibration_wt.bin
 vendor/lib64/camera/arcsoft_dc_calibration_t.bin
@@ -1837,45 +1960,6 @@ vendor/lib64/camera/camxfl115indices.bin
 vendor/lib64/camera/camxfl300v1indices.bin
 vendor/lib64/camera/camxfl300v2indices.bin
 vendor/lib64/camera/camxflcustom300indices.bin
-vendor/lib64/camera/com.qti.eeprom.gt24p128c2csli_imx766.so
-vendor/lib64/camera/com.qti.eeprom.gt24p128e2csli_s5kjn1.so
-vendor/lib64/camera/com.qti.eeprom.irs2381c_polar.so
-vendor/lib64/camera/com.qti.eeprom.truly_cmb433.so
-vendor/lib64/camera/com.qti.ois.bu63169gwz.so
-vendor/lib64/camera/com.qti.ois.dw9784.so
-vendor/lib64/camera/com.qti.sensor.imx362.so
-vendor/lib64/camera/com.qti.sensor.imx363.so
-vendor/lib64/camera/com.qti.sensor.imx376.so
-vendor/lib64/camera/com.qti.sensor.imx386.so
-vendor/lib64/camera/com.qti.sensor.imx476.so
-vendor/lib64/camera/com.qti.sensor.imx481.so
-vendor/lib64/camera/com.qti.sensor.imx519.so
-vendor/lib64/camera/com.qti.sensor.imx563.so
-vendor/lib64/camera/com.qti.sensor.imx576.so
-vendor/lib64/camera/com.qti.sensor.imx586.so
-vendor/lib64/camera/com.qti.sensor.imx588.so
-vendor/lib64/camera/com.qti.sensor.imx686.so
-vendor/lib64/camera/com.qti.sensor.imx688.so
-vendor/lib64/camera/com.qti.sensor.imx766.so
-vendor/lib64/camera/com.qti.sensor.lyt808.so;MODULE_SUFFIX=_vendor
-vendor/lib64/camera/com.qti.sensor.max7366_6dof.so
-vendor/lib64/camera/com.qti.sensor.max7366_eyetrack.so
-vendor/lib64/camera/com.qti.sensor.max7366_ov6211.so
-vendor/lib64/camera/com.qti.sensor.max7366_ov9282.so
-vendor/lib64/camera/com.qti.sensor.ov13855.so
-vendor/lib64/camera/com.qti.sensor.ov64b40.so
-vendor/lib64/camera/com.qti.sensor.ov7251.so
-vendor/lib64/camera/com.qti.sensor.s5k2l7.so
-vendor/lib64/camera/com.qti.sensor.s5k2x5sp.so
-vendor/lib64/camera/com.qti.sensor.s5k33dxx.so
-vendor/lib64/camera/com.qti.sensor.s5k3m5.so
-vendor/lib64/camera/com.qti.sensor.s5k3p9.so
-vendor/lib64/camera/com.qti.sensor.s5k4h7.so
-vendor/lib64/camera/com.qti.sensor.s5k5e9yu05.so
-vendor/lib64/camera/com.qti.sensor.s5k5e9yx04.so
-vendor/lib64/camera/com.qti.sensor.s5khp1s.so
-vendor/lib64/camera/com.qti.sensor.s5kjd1sp.so
-vendor/lib64/camera/com.qti.sensor.s5kjn1.so
 vendor/lib64/camera/fdconfigpreview.bin
 vendor/lib64/camera/fdconfigpreviewlite.bin
 vendor/lib64/camera/fdconfigsecure.bin
@@ -1888,10 +1972,6 @@ vendor/lib64/camera/imx709_3.pb
 vendor/lib64/camera/imx809_3.pb
 vendor/lib64/camera/s5k3p9_2.pb
 vendor/lib64/camera/s5k3p9_3.pb
-vendor/lib64/hw/camera.qcom.sm8650.so
-vendor/lib64/hw/camera.qcom.so
-vendor/lib64/hw/com.qti.chi.offline.so
-vendor/lib64/hw/com.qti.chi.override.so;DISABLE_DEPS
 vendor/lib64/bm3b68v04s12n53.bin
 vendor/lib64/bm3b73v04s12n50.bin
 vendor/lib64/bm4a68v08s12n52.bin
@@ -1944,123 +2024,6 @@ vendor/lib64/bm4a73v08s12n59.bin
 vendor/lib64/bm4a73v08s12n60.bin
 vendor/lib64/bm4a73v08s12n61.bin
 vendor/lib64/bm4a73v08s12n62.bin
-vendor/lib64/camx.device-impl.so
-vendor/lib64/camx.provider-impl.so
-vendor/lib64/com.qti.camx.chiiqutils.so
-vendor/lib64/com.qti.chiusecaseselector.so
-vendor/lib64/com.qti.feature2.afbrckt.so
-vendor/lib64/com.qti.feature2.anchorsync.so
-vendor/lib64/com.qti.feature2.demux.so
-vendor/lib64/com.qti.feature2.derivedoffline.so
-vendor/lib64/com.qti.feature2.fusion.so
-vendor/lib64/com.qti.feature2.generic.so
-vendor/lib64/com.qti.feature2.gs.sm8650.so
-vendor/lib64/com.qti.feature2.hdr.so
-vendor/lib64/com.qti.feature2.mcreprocrt.so
-vendor/lib64/com.qti.feature2.memcpy.so
-vendor/lib64/com.qti.feature2.metadataserializer.so
-vendor/lib64/com.qti.feature2.mfsr.so
-vendor/lib64/com.qti.feature2.ml.so
-vendor/lib64/com.qti.feature2.mux.so
-vendor/lib64/com.qti.feature2.qcfa.so
-vendor/lib64/com.qti.feature2.rawhdr.so
-vendor/lib64/com.qti.feature2.realtimeserializer.so
-vendor/lib64/com.qti.feature2.rt.so
-vendor/lib64/com.qti.feature2.rtmcx.so
-vendor/lib64/com.qti.feature2.serializer.so
-vendor/lib64/com.qti.feature2.statsregeneration.so
-vendor/lib64/com.qti.feature2.stub.so
-vendor/lib64/com.qti.feature2.swmf.so
-vendor/lib64/com.qti.qseeaon.so
-vendor/lib64/com.qti.qseeutils.so
-vendor/lib64/com.qti.settings.sm8650.so
-vendor/lib64/com.qti.stats.common.so
-vendor/lib64/com.qualcomm.mcx.distortionmapper.so
-vendor/lib64/com.qualcomm.mcx.linearmapper.so
-vendor/lib64/com.qualcomm.mcx.nonlinearmapper.so
-vendor/lib64/com.qualcomm.mcx.policy.mfl.so
-vendor/lib64/com.qualcomm.qti.mcx.usecase.extension.so
-vendor/lib64/libGCore4Cell_32E2.so
-vendor/lib64/libRGBC.so
-vendor/lib64/libSonyIMX471RmscLibrary.so
-vendor/lib64/libaidenoiser.so
-vendor/lib64/libaidenoiserv2.so
-vendor/lib64/libarcsoft_triple_sat.so;MODULE_SUFFIX=_vendor
-vendor/lib64/libarcsoft_triple_zoomtranslator.so;MODULE_SUFFIX=_vendor
-vendor/lib64/libbitmlengine.so
-vendor/lib64/libbitmlenginev2.so
-vendor/lib64/libcamerapostproc.so
-vendor/lib64/libcamxcommonutils.so
-vendor/lib64/libcamxexternalformatutils.so
-vendor/lib64/libcamxfdengine.so
-vendor/lib64/libcamxhwnodecontext.so
-vendor/lib64/libcamxifestriping.so
-vendor/lib64/libcamximageformatutils.so;DISABLE_DEPS
-vendor/lib64/libcamxjson.so
-vendor/lib64/libcamxncsdatafactory.so
-vendor/lib64/libcamxqsatalgo.so
-vendor/lib64/libcamxsettingsmanager.so
-vendor/lib64/libcamxstatscore.so
-vendor/lib64/libcamxswispiqmodule.so
-vendor/lib64/libcamxswprocessalgo.so
-vendor/lib64/libcamxtintlessalgo.so
-vendor/lib64/libchifeature2.so;DISABLE_DEPS
-vendor/lib64/libchilog.so
-vendor/lib64/libcolor-default.so
-vendor/lib64/libcom.qti.chinodeutils.so
-vendor/lib64/libcommonchiutils.so
-vendor/lib64/libdepthcomputation.so
-vendor/lib64/libdualcam_optical_zoom_control.so;MODULE_SUFFIX=_vendor
-vendor/lib64/libdualcam_video_optical_zoom.so;MODULE_SUFFIX=_vendor
-vendor/lib64/libeepromcutter.so
-vendor/lib64/libfeutils.so
-vendor/lib64/libhdr10plus.so
-vendor/lib64/libhdr_stub.so
-vendor/lib64/libhme.so
-vendor/lib64/libhwconfigurationutil.so;MODULE_SUFFIX=_vendor
-vendor/lib64/libiccprofile.so
-vendor/lib64/libipebpsstriping.so
-vendor/lib64/libipebpsstriping170.so
-vendor/lib64/libipebpsstriping480.so
-vendor/lib64/libisphwsetting.so
-vendor/lib64/libjni_aidenoiserutilv2.so
-vendor/lib64/libjni_imageutil.so
-vendor/lib64/libjpege.so
-vendor/lib64/libmctfengine_stub.so
-vendor/lib64/libmfGhostDetection.so
-vendor/lib64/libmfec.so
-vendor/lib64/libmidasserviceintf.so
-vendor/lib64/libmidasserviceintf_aidl.so
-vendor/lib64/libmmcamera_bestats.so
-vendor/lib64/libmmcamera_cac.so
-vendor/lib64/libmmcamera_lscv35.so
-vendor/lib64/libmmcamera_mfnr.so
-vendor/lib64/libmmcamera_mfnr_t4.so
-vendor/lib64/libmmcamera_pdpc.so
-vendor/lib64/libmmcamera_pnc.so
-vendor/lib64/libopencv.so
-vendor/lib64/libopencv3a.so
-vendor/lib64/libopestriping.so
-vendor/lib64/libpnc_cl_program.bin
-vendor/lib64/libqll.so
-vendor/lib64/libqll10.so
-vendor/lib64/libqllengine.so
-vendor/lib64/libqsegnet.so
-vendor/lib64/libqshcamera.so
-vendor/lib64/libsfeShiftExtrapolation.so
-vendor/lib64/libsgutils2.so
-vendor/lib64/libspectre.so
-vendor/lib64/libswregistrationalgo.so
-vendor/lib64/libtfestriping.so
-vendor/lib64/libtriplecam_optical_zoom_control.so;MODULE_SUFFIX=_vendor
-vendor/lib64/libtriplecam_video_optical_zoom.so;MODULE_SUFFIX=_vendor
-vendor/lib64/libubifocus.so
-vendor/lib64/libvideoml.so
-vendor/lib64/vendor.oplus.hardware.camera.aon-service-impl.so
-vendor/lib64/vendor.oplus.hardware.cammidasservice@1.0.so
-vendor/lib64/vendor.qti.hardware.camera.aon-service-impl.so
-vendor/lib64/vendor.qti.hardware.camera.offlinecamera-service-impl.so
-vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so
 
 # Camera firmware
 vendor/firmware/CAMERA_ICP.b00
@@ -2102,6 +2065,15 @@ vendor/lib64/libsysmon_cdsp_skel.so
 
 # Charger
 vendor/etc/charger_fw_fstab.qti
+
+# Charger (Oplus)
+odm/bin/hw/gauged
+odm/bin/hw/vendor.oplus.hardware.charger-V11-service
+odm/bin/hw/wlschgd
+odm/etc/init/vendor.oplus.hardware.charger-V11-service.rc
+odm/etc/vintf/manifest/manifest_oplus_charger_aidl.xml
+odm/etc/charge.cfg
+odm/lib64/libGaiaClient_vnd.so
 
 # Charger firmware
 odm/firmware/fastchg/22877/bms_heating_config.txt
@@ -2184,7 +2156,6 @@ vendor/lib64/vendor.qti.hardware.data.latency@1.0.so;MODULE_SUFFIX=_vendor
 vendor/lib64/vendor.qti.hardware.data.lce@1.0.so;MODULE_SUFFIX=_vendor
 vendor/lib64/vendor.qti.hardware.data.lceaidlservice-V1-ndk.so;MODULE_SUFFIX=_vendor
 vendor/lib64/vendor.qti.hardware.data.qmiaidlservice-V1-ndk.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.qti.hardware.factory-V1-ndk.so;MODULE_SUFFIX=_vendor
 vendor/lib64/vendor.qti.hardware.mwqemadapter@1.0.so;MODULE_SUFFIX=_vendor
 vendor/lib64/vendor.qti.hardware.mwqemadapteraidlservice-V1-ndk.so;MODULE_SUFFIX=_vendor
 vendor/lib64/vendor.qti.hardware.slmadapter@1.0.so;MODULE_SUFFIX=_vendor
@@ -2198,7 +2169,7 @@ vendor/bin/hw/vendor.qti.hardware.capabilityconfigstore@1.0-service
 vendor/etc/init/vendor.qti.hardware.capabilityconfigstore@1.0-service.rc
 vendor/lib64/hw/vendor.qti.hardware.capabilityconfigstore@1.0-impl.so
 
-# Connection Security
+# Connection security
 vendor/bin/qwesd
 vendor/bin/ssgqmigd
 vendor/bin/ssgtzd
@@ -2209,52 +2180,48 @@ vendor/etc/ssg/ta_config.json
 vendor/etc/ssg/tz_whitelist.json
 vendor/lib64/libtaautoload.so
 
-# Context Hub
+# Context hub
 odm/etc/init/android.hardware.contexthub-service.qmi.rc
 odm/etc/vintf/manifest/android.hardware.contexthub-service.qmi.xml
 vendor/bin/hw/android.hardware.contexthub-service.qmi
 vendor/etc/chre/preloaded_nanoapps.json
 
-# Data
-vendor/bin/ATFWD-daemon
-vendor/bin/embmsslServer
-vendor/etc/init/init.embmssl_server.rc
-vendor/etc/seccomp_policy/atfwd@2.0.policy
-vendor/etc/vintf/manifest/atfwd-saidl.xml
-vendor/etc/vintf/manifest/vendor.qti.hardware.embmssl.xml
-vendor/lib64/libembmsservice.so
-vendor/lib64/vendor.qti.hardware.embmssl@1.0.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.qti.hardware.embmssl@1.1.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.qti.hardware.embmsslaidl-V1-ndk.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.qti.hardware.radio.atfwd-V1-ndk.so
-
-# Data - ROG Phone 8 WW_36.0210.1420.48
-vendor/bin/adpl|690f315e32ce1b26d348a4a75a9a6633b6c2685a
-vendor/bin/port-bridge|bc4dcb20ac50b3a5f128915daeb0f76c5a88d016
-vendor/bin/qti|0492e8719b0feba85e6b419dfc96eb1d0c887c88
-vendor/bin/shsusrd|89bb273b633106a5ac14c1fe77be6c55bb23d70a
+# Data - LA.VENDOR.14.3.0.r1-16000-lanai.0-1
+vendor/bin/adpl|04d4e33c7e48a685b2f70287b59ec540f7b6c733
+vendor/bin/embmsslServer|11cdfa59fd755f2025678dee7e2a2f9e802e9f91
+vendor/bin/nicmd|edd84d1d77ea5c6089bf68035fd1f9a14255ee5b
+vendor/bin/port-bridge|a426649f1756fe81e79a10eb4c7e0740a4c45bd7
+vendor/bin/qti|304cc3552314ab3eb8e80ed61cda6a7425a79113
+vendor/bin/shsusrd|1b1fae94c8b9e6d0b419e17a4c8c6e39d45d1239
 vendor/etc/data/dsi_config.xml|b72d8f7cea51d1317dcf1852016537855d7a7c70
 vendor/etc/data/nicm_config.xml|582d3b9be493883f55b3e59036e865e0194c6e59
 vendor/etc/data/tlpd_oem_config.xml|c8d40cdc8b34dd132c61372459c09d84db90baa6
 vendor/etc/init/dataadpl.rc|cd4907d9bfd438fe5f5c86f5d6cec590ac0bac2a
 vendor/etc/init/dataqti.rc|6abfd1a850d782adbbb6f42c9d8ca870036b2ad1
+vendor/etc/init/init.embmssl_server.rc|694ea54b25b9ee8bb9e60517702ed3141f3b7cb8
+vendor/etc/init/nicmd.rc|8fb2d8108fea38a58ce05dcd621f4296eacb4189|f951f8bd6b98ab4eb3a660bc9e94d3314b526393
 vendor/etc/init/port-bridge.rc|e52d61a0de5e8a3b21bfbfca929e862422645377
 vendor/etc/init/shsusrd.rc|22ff980a8daaf62fd091485541a4c8c10fdeb4a9
-vendor/lib64/libconfigdb.so|beb265a36efc332c6d0e6ee1d543654851a493cd
-vendor/lib64/libdsi_netctrl.so|4a29b55b5279870dcd276412d470fe2ad4d46831
-vendor/lib64/libdsutils.so|d18a97d3af10c0f99ff99369a94c2f4d46e79b84
-vendor/lib64/libnicm.so|f46ec6336c7919bb86d35439a6b7d8ae41e96e7f
-vendor/lib64/libnicm_dsi.so|12f0582dc9ad6670666aaf2b9e0803999f9574b6
-vendor/lib64/libnicm_interface.so|882d88e43ef19ae509b2c95992590a9eb44f6049
-vendor/lib64/libnicm_internal.so|52d702ec7384c8c088bb57538f82071f3bfd4083
-vendor/lib64/libnicm_modemproxy.so|800048dfe7bf2c0c699548f70a7ec4a1fb03d9e5
-vendor/lib64/libnicm_netlink.so|819c5d31e03e7f318374b4b2c466604505745850
-vendor/lib64/libnicm_recovery.so|56996e97bb5bb9ba931775005dc604d0b6175147
-vendor/lib64/libnicm_utils.so|2307601e5e69354899dcbccae7fd9f10d33c98bc
-vendor/lib64/libnicm_vh.so|1a6b45c0b5f696259f66f7fcd645cc37a6f79f56
-vendor/lib64/libqcmaputils.so|bbc0eb0b64183d7d68b664b8d965690cfdb1a3b8
-vendor/lib64/libqdi.so|b40c769b3c3d8eda3cb54f8482552cc31429eb02
-vendor/lib64/libqdp.so|b12ad5d6e7ca6598e16e23c6abde4e2eaf8d8c45
+vendor/etc/vintf/manifest/vendor.qti.hardware.embmssl.xml|d1ffea3d357b4b5e9b5490ed74aea20666526ef5
+vendor/lib64/libconfigdb.so|1ff41ecba7ab8fee3ae8b6e5826bf7467bb7406f
+vendor/lib64/libdsi_netctrl.so|80647f921d571e7bb75e28a105e90b8dafa0f3ae
+vendor/lib64/libdsutils.so|8dc5c3719cb2e9b89a9e5f56159435c4519e106d
+vendor/lib64/libembmsservice.so|7e36292ede8a79336f4781f961d4f21eb8b118c1
+vendor/lib64/libnicm.so|b199c32be1ddd4b1f6d604b7a9ac9a657964cf61
+vendor/lib64/libnicm_dsi.so|a05be927c2f64c2475e348e89e293fd2f75fbc59
+vendor/lib64/libnicm_interface.so|d5993319002c867e508efcd9d95e206fa2368268
+vendor/lib64/libnicm_internal.so|aecbafe1697e4616ac309d9fe5842454671418b8
+vendor/lib64/libnicm_modemproxy.so|493fe98d53ea532f218e9ceabea0686dd75cbed5
+vendor/lib64/libnicm_netlink.so|9a4795a514afa46d94de3548c77688bb1dc745da
+vendor/lib64/libnicm_recovery.so|c74322bf6df7ffc11b7e91bd014af69e6b61e733
+vendor/lib64/libnicm_utils.so|9c7ee60e32915458778c00e0f4e5eb01ffa5e31e
+vendor/lib64/libnicm_vh.so|6ab986062e31711032c8296e177d4a8d54eb0abd
+vendor/lib64/libqcmaputils.so|94df92516a56276ecf9f40deaecaf83f3b3be4dd
+vendor/lib64/libqdi.so|dc4b9acdd035e79f2223d69bec4baeb93645b50d
+vendor/lib64/libqdp.so|53ad0e423d721bd0b279d5204bfec299b0bcf189
+vendor/lib64/vendor.qti.hardware.embmssl@1.0.so;MODULE_SUFFIX=_vendor|f6b16d7e892c3f92d85815c334bbf40ed4ff0d8b
+vendor/lib64/vendor.qti.hardware.embmssl@1.1.so;MODULE_SUFFIX=_vendor|fa451ff66a007d5eebff552d2fc1286a80c600df
+vendor/lib64/vendor.qti.hardware.embmsslaidl-V1-ndk.so;MODULE_SUFFIX=_vendor|8c025b51aa9e399df964161fff57a8af46f23538
 
 # DCF
 vendor/bin/qsap_dcfd
@@ -2272,39 +2239,47 @@ vendor/lib64/libdiag.so
 vendor/lib64/libdiagjni.so
 vendor/lib64/vendor.qti.diaghal@1.0.so;MODULE_SUFFIX=_vendor
 
-# Display calibration data
-my_product/vendor/etc/display_apollo_list_AA545_P_3_A0005_dsc_cmd_mode_panel.xml:vendor/etc/display_apollo_list_AA545_P_3_A0005_dsc_cmd_mode_panel.xml
-odm/etc/display/qdcm_calib_data_AA545_P_3_A0005_dsc_cmd_mode_panel.json
-vendor/etc/ltm_config_AA545_P_3_A0005_dsc_cmd_mode_panel.xml
-vendor/etc/ltm_config_AC090_P_3_A0005_dsc_cmd_mode_panel.xml
-
 # Display (Features)
-odm/etc/init/hw/init.oplus.display.rc
 vendor/bin/feature_enabler_client
 vendor/etc/init/feature_enabler_client.rc
-vendor/lib64/libPanelChaplin.so
+vendor/lib64/libfeutils.so
+
+# Display (Gralloc)
+vendor/lib64/libmemutils.so
 
 # Display (HDR)
+vendor/lib64/libhdr_backlight_adapter.so
 vendor/lib64/libhdr_tm.so
 vendor/lib64/libhdrdynamic.so
 vendor/lib64/libhdrdynamicootf.so
 vendor/lib64/libhdrvivid.so
 
-# Display (HWC)
-vendor/bin/qdcmss
-vendor/etc/init/qdcmss.rc
-vendor/etc/snapdragon_color_libs_config.xml
-vendor/lib64/libdpp_manager.so
-vendor/lib64/libdpps.so
-vendor/lib64/libgame_enhance.so
-vendor/lib64/libhwcsensor.so
-vendor/lib64/libmemutils.so
-vendor/lib64/libqdcm-algo.so
-vendor/lib64/libqdcm-json-mode-parser.so
-vendor/lib64/libqdcm-mode-parser.so
-vendor/lib64/libsnapdragoncolor-manager.so
-vendor/lib64/libsnapdragoncolor-qdcm.so
-vendor/lib64/vendor.qti.hardware.qdutils_disp@1.0.so
+# Display (Oplus)
+odm/bin/hw/vendor.oplus.hardware.displaypanelfeature-service
+odm/bin/cwb_utils_aidl
+odm/etc/init/hw/init.oplus.display.rc
+odm/etc/init/vendor.oplus.hardware.displaypanelfeature-service.rc
+odm/etc/vintf/manifest/manifest_displaycolorfeature_aidl.xml
+odm/etc/vintf/manifest/manifest_oplus_displaypanelfeature_aidl.xml
+odm/etc/displaycolorfeaturecfg.xml
+odm/lib64/libdisplayaidlapis.so
+odm/lib64/libdisplaycolorfeature.so
+odm/lib64/libdisplayfossfeature_nature.so
+odm/lib64/libdpaservice.so
+vendor/etc/2024-01-12_platform_RSA_license_a226ad89-a187-4b14-9447-d20bfe9dac1a.pfm
+vendor/etc/oem_51_prj_OppoLTM8650_1689712162019.pfm
+vendor/lib64/libPanelChaplin.so
+vendor/lib64/libcwb_client_vendor.so
+vendor/lib64/libdtlm.so
+
+# Display (Pixelworks firmware)
+odm/firmware/iris7.fw
+odm/firmware/iris7_ccf1.fw
+odm/firmware/iris7_ccf2.fw
+odm/firmware/iris7_ccf3.fw
+odm/firmware/iris7_ccf4.fw
+odm/firmware/pxlw_i7_panel_AA545_P_3_A0005_dsc_cmd.fw
+odm/firmware/pxlw_vtdr6130_fhd_plus_vid.fw
 
 # Display (Pixelworks)
 odm/bin/hw/vendor.pixelworks.hardware.feature-service
@@ -2393,39 +2368,55 @@ odm/lib64/libpwirisservicesi.so
 odm/lib64/libpwirissoft.so
 odm/lib64/libpwsoftirisPCS.so
 odm/lib64/libsnapdragoncolor-pxlw.so
-odm/lib64/vendor.pixelworks.hardware.display-V2-ndk.so
 odm/lib64/vendor.pixelworks.hardware.display-impl-i7.so
 odm/lib64/vendor.pixelworks.hardware.display-impl-i7p.so
 odm/lib64/vendor.pixelworks.hardware.display-impl-si.so
-odm/lib64/vendor.pixelworks.hardware.display-translate-V2-ndk.so
-odm/lib64/vendor.pixelworks.hardware.display@1.0.so
-odm/lib64/vendor.pixelworks.hardware.display@1.1.so
-odm/lib64/vendor.pixelworks.hardware.display@1.2.so
-odm/lib64/vendor.pixelworks.hardware.feature-V1-ndk.so
-odm/lib64/vendor.pixelworks.hardware.feature@1.0.so
-odm/lib64/vendor.pixelworks.hardware.feature@1.1.so
 vendor/lib64/libpwirisfeature.so;MODULE_SUFFIX=_vendor
 vendor/lib64/libpwirishal.so
 vendor/lib64/libpwirishalwrapper.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.pixelworks.hardware.display-V2-ndk.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.pixelworks.hardware.display@1.0.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.pixelworks.hardware.display@1.1.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.pixelworks.hardware.display@1.2.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.pixelworks.hardware.feature-V1-ndk.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.pixelworks.hardware.feature@1.0.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.pixelworks.hardware.feature@1.1.so;MODULE_SUFFIX=_vendor
-
-# Display (Pixelworks firmware)
-odm/firmware/iris7.fw
-odm/firmware/iris7_ccf1.fw
-odm/firmware/iris7_ccf2.fw
-odm/firmware/iris7_ccf3.fw
-odm/firmware/iris7_ccf4.fw
-odm/firmware/pxlw_i7_panel_AA545_P_3_A0005_dsc_cmd.fw
-odm/firmware/pxlw_vtdr6130_fhd_plus_vid.fw
 
 # Display (SDM)
 vendor/bin/init.qti.graphics.sh
+vendor/etc/init/init.qti.graphics.rc
+vendor/etc/clstc_config_library.xml
+vendor/etc/snapdragon_color_libs_config.xml
+vendor/lib64/libbacklight-calib.so
+vendor/lib64/libclstc_algorithm_adapter.so
+vendor/lib64/libclstc_gcp_adapter.so
+vendor/lib64/libclstc_tm.so
+vendor/lib64/libcolor-default.so
+vendor/lib64/libdigital-dimming.so
+vendor/lib64/libdisp-aba.so
+vendor/lib64/libdisplayqos.so
+vendor/lib64/libdisplayskuutils.so
+vendor/lib64/libdpp_manager.so
+vendor/lib64/libdpps.so
+vendor/lib64/libgame_enhance.so
+vendor/lib64/libintervmipc.so
+vendor/lib64/libqdcm-algo.so
+vendor/lib64/libqdcm-json-mode-parser.so
+vendor/lib64/libqdcm-mode-parser.so
+vendor/lib64/libqrtrclient.so
+vendor/lib64/libqseed3.so
+vendor/lib64/librcmask.so
+vendor/lib64/libsdm-color.so
+vendor/lib64/libsdm-colormgr-algo.so
+vendor/lib64/libsdm-disp-vndapis.so
+vendor/lib64/libsdmextension.so
+vendor/lib64/libsnapdragoncolor-manager.so
+vendor/lib64/libsnapdragoncolor-qdcm.so
+vendor/lib64/libtestutils.so
+vendor/lib64/libtinyxml2_1.so
+vendor/lib64/libvmfilexfer.so
+vendor/lib64/vendor.qti.hardware.qdutils_disp@1.0.so
+
+# Display calibration data
+my_product/vendor/etc/display_apollo_list_AA545_P_3_A0005_dsc_cmd_mode_panel.xml:vendor/etc/display_apollo_list_AA545_P_3_A0005_dsc_cmd_mode_panel.xml
+odm/etc/display/qdcm_calib_data_AA545_P_3_A0005_dsc_cmd_mode_panel.json
+vendor/etc/ltm_config_AA545_P_3_A0005_dsc_cmd_mode_panel.xml
+vendor/etc/ltm_config_AC090_P_3_A0005_dsc_cmd_mode_panel.xml
+
+# Display configs
 vendor/etc/display/DPU1010.xml
 vendor/etc/display/DPU1020.xml
 vendor/etc/display/DPU10__.xml
@@ -2434,33 +2425,6 @@ vendor/etc/display/DPU9__.xml
 vendor/etc/display/advanced_sf_offsets.xml
 vendor/etc/display/perf_hint_threshold.xml
 vendor/etc/display/thermallevel_to_fps.xml
-vendor/etc/init/init.qti.graphics.rc
-vendor/etc/clstc_config_library.xml
-vendor/lib64/libbacklight-calib.so
-vendor/lib64/libclstc_algorithm_adapter.so
-vendor/lib64/libclstc_gcp_adapter.so
-vendor/lib64/libclstc_tm.so
-vendor/lib64/libdigital-dimming.so
-vendor/lib64/libdisplayqos.so
-vendor/lib64/libdisplayskuutils.so
-vendor/lib64/libhdr_backlight_adapter.so
-vendor/lib64/libintervmipc.so
-vendor/lib64/libqrtrclient.so
-vendor/lib64/libqseed3.so
-vendor/lib64/librcmask.so
-vendor/lib64/libsdm-color.so
-vendor/lib64/libsdm-colormgr-algo.so
-vendor/lib64/libsdm-disp-vndapis.so
-vendor/lib64/libsdmextension.so
-vendor/lib64/libtestutils.so
-vendor/lib64/libtinyxml2_1.so
-vendor/lib64/libvmfilexfer.so
-
-# Display postprocessing
-vendor/bin/hw/vendor.qti.hardware.display.color-service
-vendor/bin/ppd
-vendor/etc/init/vendor.qti.hardware.display.color-service.rc
-vendor/lib64/libdisp-aba.so
 
 # Display firmware
 vendor/firmware/dpAP_full.mbn
@@ -2468,12 +2432,12 @@ vendor/firmware/dpAP_mini.mbn
 vendor/firmware/dpAP_modemssr.mbn
 vendor/firmware/dpMSA.mbn
 
-# Dolby Vision
-odm/etc/dolby/display/dolby_vision.cfg
-odm/etc/dolby/dolby_vision.cfg
-odm/etc/media_codecs_dolby_vision.xml:vendor/etc/media_codecs_dolby_vision.xml
-odm/lib64/libdolbyclstc.so
-vendor/etc/dolby_vision.cfg
+# Display services
+vendor/bin/hw/vendor.qti.hardware.display.color-service
+vendor/bin/ppd
+vendor/bin/qdcmss
+vendor/etc/init/qdcmss.rc
+vendor/etc/init/vendor.qti.hardware.display.color-service.rc
 
 # DPM
 vendor/bin/dpmQmiMgr
@@ -2498,8 +2462,44 @@ vendor/etc/init/vendor.qti.hardware.dsp@1.0-service.rc
 vendor/etc/seccomp_policy/vendor.qti.hardware.dsp.policy
 vendor/lib64/vendor.qti.hardware.dsp@1.0.so
 
+# DSP modules
+vendor/lib64/rfs/dsp/libQ6MSFR_manager_skel.so
+vendor/lib64/rfs/dsp/libVppAisQnnHtp.so
+vendor/lib64/rfs/dsp/libVppFrcQnnHtp.so
+vendor/lib64/rfs/dsp/libapn_dsp_skel.so
+vendor/lib64/rfs/dsp/libbitml_nsp_73nb_skel.so
+vendor/lib64/rfs/dsp/libbitml_nsp_75na_skel.so
+vendor/lib64/rfs/dsp/libdpp_engine_skel.so
+vendor/lib64/rfs/dsp/libdspCV_skel.so
+vendor/lib64/rfs/dsp/libevadsp.so
+vendor/lib64/rfs/dsp/libfastcvadsp.so
+vendor/lib64/rfs/dsp/libfastcvdsp_skel.so
+vendor/lib64/rfs/dsp/libhdr_skel.so
+vendor/lib64/rfs/dsp/libhme_dsp_skel.so
+vendor/lib64/rfs/dsp/libmobilenet_dsp_frc.so
+vendor/lib64/rfs/dsp/libmobilenet_dsp_frc_networks.so
+vendor/lib64/rfs/dsp/libnsp_ipc_cdsp_skel.so
+vendor/lib64/rfs/dsp/libosie_skel.so
+vendor/lib64/rfs/dsp/libqsegnetengine_dsp_skel.so
+vendor/lib64/rfs/dsp/libscveT2T_skel.so
+vendor/lib64/rfs/dsp/libvpp_ais.so
+vendor/lib64/rfs/dsp/libvpp_ais_networks.so
+vendor/lib64/rfs/dsp/libvpp_frc.so
+vendor/lib64/rfs/dsp/libvpp_svc_skel.so
+vendor/lib64/rfs/dsp/libvpp_vqa_networks.so
+vendor/lib64/rfs/dsp/libworker_pool.so
+
 # ESE
 vendor/lib64/vendor.qti.esepowermanager@1.0.so
+
+# eSIM
+odm/bin/hw/vendor.oplus.hardware.esim@1.0-service
+odm/etc/init/esim@1.0-service.rc
+odm/etc/vintf/manifest/manifest_oplus_esim.xml
+
+# eUICC
+my_product/etc/permissions/EuiccGoogle_grant_permissions_list.xml:product/etc/permissions/privapp-permissions-euiccgoogle.xml
+my_product/priv-app/EuiccGoogle/EuiccGoogle.apk:product/priv-app/EuiccGoogle/EuiccGoogle.apk;PRESIGNED
 
 # EVA
 vendor/etc/eva/facedetection/bias.dat
@@ -2585,7 +2585,7 @@ odm/vendor/firmware/facereg.b07
 odm/vendor/firmware/facereg.b08
 odm/vendor/firmware/facereg.mdt
 
-# FASTCV
+# FastCV
 vendor/lib64/libfastcvdsp_stub.so
 vendor/lib64/libfastcvopt.so
 
@@ -2614,7 +2614,7 @@ odm/vendor/firmware/uff_spi.b07
 odm/vendor/firmware/uff_spi.b08
 odm/vendor/firmware/uff_spi.mdt
 
-# Fingerprint Pay
+# Fingerprint pay
 odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprintpay@1.0-service
 odm/etc/init/vendor.oplus.hardware.biometrics.fingerprintpay@1.0-service.rc
 odm/etc/vintf/manifest/manifest_oplus_ifaa.xml
@@ -2622,7 +2622,7 @@ odm/lib64/libifaa_factory.so
 odm/lib64/librpmbengclient.so
 odm/lib64/libsecurity_event_dcs_vnd.so
 
-# Fingerprint Pay firmware
+# Fingerprint pay firmware
 odm/vendor/firmware/alipay.b00
 odm/vendor/firmware/alipay.b01
 odm/vendor/firmware/alipay.b02
@@ -2709,28 +2709,34 @@ vendor/lib64/libxtadapter.so
 vendor/lib64/vendor.qti.gnss-V6-ndk.so
 vendor/lib64/vendor.qti.gnss-service.so
 
-# Graphics (Adreno)  - ROG Phone 8 WW_36.0210.1420.48
-vendor/lib64/egl/eglSubDriverAndroid.so|2f16d4091de26bb0e24b726d95bf3ac5a73ad2d2
-vendor/lib64/egl/libEGL_adreno.so;SYMLINK=vendor/lib64/libEGL_adreno.so|02e863881eff132f3a6f726824f9a33ddaacd717
+# Graphics (Adreno) - mivendor_pad8650_eea OS4.0.1.0.XOZEU
+vendor/gpu/kbc/sequence_manifest.bin|ec14c65fc1c9a06c8e08859b23e2a13f89a742cb
+vendor/gpu/kbc/unified_kbcs_64.bin|06fc4529eef314adb59241b09d2b8ac9d54c708d
+vendor/gpu/kbc/unified_ksqs.bin|6dd48ef323ef2d4c3633fde97f83db62bbd31446
+vendor/lib64/egl/eglSubDriverAndroid.so|84586205ac1bce16da3d0c5f84ad1b0b0dad21fe
+vendor/lib64/egl/libEGL_adreno.so;SYMLINK=vendor/lib64/libEGL_adreno.so|e6177dc5e3f89b6dae41fdb34f968254105ac025
 vendor/lib64/egl/libGLESv1_CM_adreno.so|9c667937b0d5e51a674d56e112684fea796c4e42
-vendor/lib64/egl/libGLESv2_adreno.so;SYMLINK=vendor/lib64/libGLESv2_adreno.so|e34e1fd94f5667de93ddf008840b7c4b46f74583
-vendor/lib64/egl/libVkLayer_ADRENO_qprofiler.so|11c9e43d770d677baffaa6ef44751e0faaffbd71
+vendor/lib64/egl/libGLESv2_adreno.so;SYMLINK=vendor/lib64/libGLESv2_adreno.so|0f5ecf3802db88ddb90bc54acc460ef060a60556
+vendor/lib64/egl/libVkLayer_ADRENO_qprofiler.so|65541b0691c25c09a66f355d16297cbb22dd15e2
 vendor/lib64/egl/libq3dtools_adreno.so;SYMLINK=vendor/lib64/libq3dtools_adreno.so|b754367f7547601982d789e8373bfc0d95ba2e16
-vendor/lib64/egl/libq3dtools_esx.so|b9faf39b95a44c934ea8ec27868cea990ede38b6
-vendor/lib64/libCB.so|0616a283b52718baf35abf3c4cdb34eea05434bc
+vendor/lib64/egl/libq3dtools_esx.so|fa2deb240533c360d8cbc55f54f9584d7dd359fe
+vendor/lib64/libCB.so|39b24a8357d9f545add32001352afc1c7bf44cbe
 vendor/lib64/libOpenCL.so|07c0984f0c662768fb16c5927d086105a734f7b0
 vendor/lib64/libOpenCL_adreno.so|1e421fd8f826398303f6a9000e08bdbed6f15b29
-vendor/lib64/libadreno_app_profiles.so|fb33df624010ddb288c75b3952d1ee9d97a89722
-vendor/lib64/libadreno_utils.so|7ae80ea4fb56c506c867b17bb1741f5f03d71ed7
-vendor/lib64/libgpudataproducer.so|1a59e0c7a79db0555be0364728c6626e1aee6603
-vendor/lib64/libgsl.so|ddac31957126a7e72a61196c0a1f27cfb5d80c7f
-vendor/lib64/libkcl.so|111f2392c8a76f00485f109f3bc26b6844f52f06
-vendor/lib64/libkernelmanager.so|f8f4d3ee0b0aceacf92a35676909a45d3cb881c4
-vendor/lib64/libllvm-glnext.so|1e503591bbc63308a9fc6bae285c4623dd674026
-vendor/lib64/libllvm-qcom.so|e8f013019aa86d6b0083771d77a2182da3cafd6e
-vendor/lib64/libllvm-qgl.so|7aee7a5130d13a248b6176343e5e6b373f25138a
+vendor/lib64/libadreno_app_profiles.so|29ee49270786d7693c4285b04e5df7a5dc7ce330
+vendor/lib64/libadreno_utils.so|69c8a7db94d794867158eac89d9ed71952306899
+vendor/lib64/libgpudataproducer.so|7409f7ff52442a35cfde1171a5fb0ec6600fd5bd
+vendor/lib64/libgsl.so|7141ba8df65d7e2764096e05547609ddf37510ff
+vendor/lib64/libkcl.so|2c6ff9fedf947ff579ade7f7fbebfa718db2f7f8
+vendor/lib64/libkernelmanager.so|6b2b779f516275b937a4520b4e89daf994c7be3c
+vendor/lib64/libllvm-glnext.so|2c1d915208a83eefdd2879c594bad8d741b2319d
+vendor/lib64/libllvm-qcom.so|35cadaacccb8860d57d76e23ba51fbb9b85c915b
+vendor/lib64/libllvm-qgl.so|28755062703aef883559b5f242df9e808b079ccf
 
-# Graphics (Adreno firmware)
+# Graphics (Vulkan) - mivendor_pad8650_eea OS4.0.1.0.XOZEU
+vendor/lib64/hw/vulkan.adreno.so|f26f46953898c4810f25315f922cc0dd2e466e9f
+
+# Graphics firmware
 vendor/firmware/gen70900_aqe.fw
 vendor/firmware/gen70900_sqe.fw
 vendor/firmware/gen70900_zap.mbn
@@ -2739,12 +2745,6 @@ vendor/firmware/gen71100_sqe.fw
 vendor/firmware/gen71100_zap.mbn
 vendor/firmware/gmu_gen70900.bin
 vendor/firmware/qps615_fw.bin
-vendor/gpu/kbc/sequence_manifest.bin
-vendor/gpu/kbc/unified_kbcs_64.bin
-vendor/gpu/kbc/unified_ksqs.bin
-
-# Graphics (Vulkan) - ROG Phone 8 WW_36.0210.1420.48
-vendor/lib64/hw/vulkan.adreno.so|b553689792723b9be10c2c68de862f920a01adaf
 
 # HDCP
 vendor/bin/hdcp1prov
@@ -2786,7 +2786,7 @@ system_ext/etc/horae/horae_SM8650.conf
 system_ext/etc/horae/horae_SM8650_CAIHONG.conf
 system_ext/etc/init/horae.rc
 
-# Hotword Enrollment
+# Hotword enrollment
 my_product/etc/sysconfig/com.android.hotwordenrollment.common.util.xml:product/etc/sysconfig/com.android.hotwordenrollment.common.util.xml
 my_product/framework/com.android.hotwordenrollment.common.util.jar:product/framework/com.android.hotwordenrollment.common.util.jar
 my_product/priv-app/HotwordEnrollmentXGoogleHEXAGON_WIDEBAND.apk:product/priv-app/HotwordEnrollmentXGoogleHEXAGON_WIDEBAND/HotwordEnrollmentXGoogleHEXAGON_WIDEBAND.apk
@@ -2798,9 +2798,9 @@ vendor/etc/init/android.hardware.identity-service-qti.rc
 vendor/etc/vintf/manifest/manifest_identity_credential.xml
 vendor/lib64/libqtiidentitycredential.so
 
-# IMS - ROG Phone 8 WW_36.0210.1420.48
-vendor/bin/ims-dataservice-daemon|c32c584b3b8627b129a09959e6895763962c09bc
-vendor/bin/ims_rtp_daemon|02f326df83208c819c5f5e938343e7529dca9644
+# IMS - LA.VENDOR.14.3.0.r1-16000-lanai.0-1
+vendor/bin/ims-dataservice-daemon|040e00cd6c1ff33e3fa6984d0961736368f9b4d4
+vendor/bin/ims_rtp_daemon|e802e2adb389ed75eab7197d95dfa057c0e00e24
 vendor/bin/imsdaemon|4326a7a1471fb6ee77f23c6ac7598089515cecc9
 vendor/etc/init/ims-dataservice-daemon.rc|bf7f184c8975bd6af457d5b9ec544174bf09a2ab
 vendor/etc/init/ims_rtp_daemon.rc|9eac78a24604733b51492df7454932ef81def2b1
@@ -2817,17 +2817,17 @@ vendor/lib64/com.qualcomm.qti.uceservice@2.0.so;MODULE_SUFFIX=_vendor|55dd7012f7
 vendor/lib64/com.qualcomm.qti.uceservice@2.1.so;MODULE_SUFFIX=_vendor|8259e8c8fb7f2ee0fbbdb3f1b394096bf5f7f154
 vendor/lib64/com.qualcomm.qti.uceservice@2.2.so;MODULE_SUFFIX=_vendor|ed3e4422098218823e9d116c140295a2628aa5c6
 vendor/lib64/com.qualcomm.qti.uceservice@2.3.so;MODULE_SUFFIX=_vendor|472b8cea8b222503c08e5a79afbe8ffc749dacd9
-vendor/lib64/lib-imscommon.so|6bc643b1782462b69040de0d727f2368c475ed40
-vendor/lib64/lib-imsdcservice.so|8758f7ad3e3cdc1488175d0a9462cad0cf07bd71
-vendor/lib64/lib-imsdpl.so|543a2b7ff3e8cef46831cc14b88e31d0a5573292
+vendor/lib64/lib-imscommon.so|715623af519ed6537ed0a70c442577613d450f55
+vendor/lib64/lib-imsdcservice.so|7ef384576ac020420f400cb372d4627d44664376
+vendor/lib64/lib-imsdpl.so|940ae834cb3786869e17b5e11fc0ab0b12bb7f0c
 vendor/lib64/lib-imsqimf.so|d7e1fcc772c10ed522ece07d25707d21006baeb0
-vendor/lib64/lib-imsrcsservice.so|069ff86c97cdfd04fc0c27337a9c15f1740018f6
-vendor/lib64/lib-imsservice.so|c5a4a46b9f6649efc7601a53d603dd9e76a4cc1e
-vendor/lib64/lib-imsvtcore.so|4e2cc87f332fe90803dd68f523761772419e1e20
+vendor/lib64/lib-imsrcsservice.so|b80c2f978a889b7fb9036780a117b59c139390ba
+vendor/lib64/lib-imsservice.so|f58943c4fd1687efb4a0b5e5dc5e1fe9696750f4
+vendor/lib64/lib-imsvtcore.so|3324cfcd14b1266ceb8f631c6b10c299f28881db
 vendor/lib64/lib-imsxml.so|19b6b6c7d838517caadf66f136ccc39b84d13ec5
 vendor/lib64/lib-rtpcommon.so|f6bc6a794ba842d7253058b38c7ec954079416e9
-vendor/lib64/lib-rtpcore.so|8064638589e3912d3bfc3c7c051f31a1d4dbbcf0
-vendor/lib64/lib-rtpsl.so|b30133c9e9bd78f7315b732b6d3fd7964e4379ae
+vendor/lib64/lib-rtpcore.so|2ce815df782b52ef638d4620445d09df9c08095e
+vendor/lib64/lib-rtpsl.so|c2f7b2d6d2507b2a2c892f98188693f8fd7d9287
 vendor/lib64/librcc.so|1bf17bd7043d10a7f71781c0fe7ece59961ca72a
 vendor/lib64/vendor.qti.ImsRtpService-V1-ndk.so;MODULE_SUFFIX=_vendor|c0a205538efc95e75828c2e7d3c00864f63e165a
 vendor/lib64/vendor.qti.ImsRtpService-aidl-Impl.so|54cd867ad4bb5522fbeba767c9fc8cf341e5bcae
@@ -2858,7 +2858,8 @@ vendor/lib64/vendor.qti.ims.rcsuceaidlservice-V1-ndk.so;MODULE_SUFFIX=_vendor|26
 vendor/lib64/vendor.qti.imsrtpservice@3.0.so;MODULE_SUFFIX=_vendor|b3597f5fd82705f326ddfdfb6e0fc4e7f8bcc34e
 vendor/lib64/vendor.qti.imsrtpservice@3.1.so;MODULE_SUFFIX=_vendor|481335e1386f9505af285bf2dc10a2956a269d9c
 
-# Kernel
+# Init
+vendor/bin/init.crda.sh
 vendor/bin/init.kernel.post_boot-cliffs.sh
 vendor/bin/init.kernel.post_boot-cliffs_2_2_1.sh
 vendor/bin/init.kernel.post_boot-cliffs_2_3_0.sh
@@ -2866,28 +2867,15 @@ vendor/bin/init.kernel.post_boot-cliffs_3_3_1.sh
 vendor/bin/init.kernel.post_boot-memory.sh
 vendor/bin/init.kernel.post_boot-pineapple_2_3_1_1.sh
 vendor/bin/init.kernel.post_boot-pineapple_2_3_2_0.sh
+vendor/bin/init.mdm.sh
 vendor/bin/init.qcom.class_core.sh
+vendor/bin/init.qcom.coex.sh
+vendor/bin/init.qcom.efs.sync.sh
+vendor/bin/init.qcom.sdio.sh
 vendor/bin/init.qti.kernel.sh
 vendor/bin/init.qti.write.sh
 vendor/bin/system_dlkm_modprobe.sh
 vendor/bin/vendor_modprobe.sh
-vendor/bin/init.crda.sh
-vendor/bin/init.mdm.sh
-vendor/bin/init.qcom.coex.sh
-vendor/bin/init.qcom.efs.sync.sh
-vendor/bin/init.qcom.sdio.sh
-
-# Keymaster
-vendor/bin/hw/android.hardware.security.keymint-service-qti
-vendor/bin/KmInstallKeybox
-vendor/etc/init/android.hardware.security.keymint-service-qti.rc
-vendor/etc/vintf/manifest/android.hardware.security.keymint-service-qti.xml
-vendor/lib64/libkeymasterdeviceutils.so
-vendor/lib64/libkeymasterprovision.so
-vendor/lib64/libkeymasterutils.so
-vendor/lib64/libqtikeymaster4.so
-vendor/lib64/libqtikeymint.so
-vendor/lib64/libspcom.so
 
 # Limits
 vendor/bin/hw/vendor.qti.hardware.limits@1.2-service
@@ -2897,47 +2885,33 @@ vendor/lib64/vendor.qti.hardware.limits@1.0.so;MODULE_SUFFIX=_vendor
 vendor/lib64/vendor.qti.hardware.limits@1.1.so;MODULE_SUFFIX=_vendor
 vendor/lib64/vendor.qti.hardware.limits@1.2.so;MODULE_SUFFIX=_vendor
 
+# Location (Oplus)
+odm/lib64/lib_geofencing.so
+odm/lib64/libqsh.utils.so
+
+# Log core (Oplus)
+odm/bin/oldc_vnd
+odm/lib64/libolc_vnd.so
+vendor/lib64/libolc_vnd.so;MODULE_SUFFIX=_vendor
+
 # Media
-odm/etc/camera/media_profiles.xml:vendor/etc/media_profiles_cliffs_v1.xml;TRYSRCFIRST
-odm/etc/media_profiles_V1_0.xml
-odm/lib64/libdolbydecoderprocessor.so
-odm/lib64/libdolbyeglcore.so
-odm/lib64/libdolbyencoderprocessor.so
-odm/lib64/libdolbyottcameracontrol.so
-odm/lib64/libqcodec2_dolbydecoderfilter.so
-odm/lib64/libqcodec2_dolbyencoderfilter.so
 vendor/bin/hw/qconfigservice
-vendor/bin/hw/vendor.qti.media.c2@1.0-service
-vendor/bin/hw/vendor.qti.media.c2audio@1.0-service
 vendor/bin/init.qti.media.sh
 vendor/etc/init/init.qti.media.rc
 vendor/etc/init/qconfig.rc
+vendor/etc/vintf/manifest/vendor.qti.hardware.qconfig-service.xml
+vendor/lib64/libqconfigclient.so
+vendor/lib64/vendor.qti.hardware.qconfig-V1-ndk.so
+
+# Media (Codec2)
+vendor/bin/hw/vendor.qti.media.c2@1.0-service
+vendor/bin/hw/vendor.qti.media.c2audio@1.0-service
 vendor/etc/init/vendor.qti.media.c2@1.0-service.rc
 vendor/etc/init/vendor.qti.media.c2audio@1.0-service.rc
-vendor/etc/media_cliffs_v0/video_system_specs.json
-vendor/etc/media_cliffs_v1/video_system_specs.json
-vendor/etc/media_pineapple/video_system_specs.json
 vendor/etc/seccomp_policy/codec2.vendor.base-arm64.policy
 vendor/etc/seccomp_policy/codec2.vendor.ext-arm64.policy
 vendor/etc/vintf/manifest/c2_manifest_vendor.xml
 vendor/etc/vintf/manifest/c2_manifest_vendor_audio.xml
-vendor/etc/vintf/manifest/vendor.qti.hardware.qconfig-service.xml
-vendor/etc/media_codecs.xml
-vendor/etc/media_codecs_cliffs_v0.xml
-vendor/etc/media_codecs_cliffs_v1.xml
-vendor/etc/media_codecs_performance_cliffs_v0.xml
-vendor/etc/media_codecs_performance_cliffs_v1.xml
-vendor/etc/media_codecs_performance_pineapple.xml
-vendor/etc/media_codecs_performance_pineapple_vendor.xml
-vendor/etc/media_codecs_pineapple.xml
-vendor/etc/media_codecs_pineapple_vendor.xml
-vendor/etc/media_profiles_V1_0.xml
-vendor/etc/media_profiles_cliffs_v0.xml
-vendor/etc/media_profiles_pineapple.xml
-vendor/etc/media_profiles_vendor.xml
-vendor/etc/mem_logger_config.xml
-vendor/lib64/libQcelp13SwCodec.so
-vendor/lib64/libmmosal_vendor.so
 vendor/lib64/libqc2audio_base.so
 vendor/lib64/libqc2audio_basecodec.so
 vendor/lib64/libqc2audio_core.so
@@ -2959,20 +2933,39 @@ vendor/lib64/libqcodec2_platform.so
 vendor/lib64/libqcodec2_streaminteg_filter.so
 vendor/lib64/libqcodec2_utils.so
 vendor/lib64/libqcodec2_v4l2codec.so
-vendor/lib64/libqconfigclient.so
-vendor/lib64/qti.video.utils.videobufferlayout.so
-vendor/lib64/vendor.qti.hardware.qconfig-V1-ndk.so
 
-# MMI
-vendor/bin/hw/vendor.qti.hardware.factory-service
-vendor/bin/hw/vendor.qti.hardware.factory@1.0-service
-vendor/bin/mmid
-vendor/etc/init/vendor.qti.hardware.factory-service.rc
-vendor/etc/init/vendor.qti.hardware.factory@1.0-service.rc
-vendor/etc/permissions/vendor.qti.hardware.factory.xml
-vendor/etc/vintf/manifest/vendor.qti.hardware.factory.ifactory.xml
-vendor/lib64/vendor.qti.hardware.factory@1.0.so
-vendor/lib64/vendor.qti.hardware.factory@1.1.so
+# Media (Dolby Vision)
+odm/etc/dolby/display/dolby_vision.cfg
+odm/etc/dolby/dolby_vision.cfg
+odm/etc/media_codecs_dolby_vision.xml:vendor/etc/media_codecs_dolby_vision.xml
+odm/lib64/libdolbyclstc.so
+odm/lib64/libdolbydecoderprocessor.so
+odm/lib64/libdolbyeglcore.so
+odm/lib64/libdolbyencoderprocessor.so
+odm/lib64/libdolbyottcameracontrol.so
+odm/lib64/libqcodec2_dolbydecoderfilter.so
+odm/lib64/libqcodec2_dolbyencoderfilter.so
+vendor/etc/dolby_vision.cfg
+
+# Media configs
+odm/etc/camera/media_profiles.xml:vendor/etc/media_profiles_pineapple.xml;TRYSRCFIRST
+odm/etc/camera/media_profiles.xml:vendor/etc/media_profiles_cliffs_v1.xml;TRYSRCFIRST
+odm/etc/media_profiles_V1_0.xml
+vendor/etc/media_cliffs_v0/video_system_specs.json
+vendor/etc/media_cliffs_v1/video_system_specs.json
+vendor/etc/media_pineapple/video_system_specs.json
+vendor/etc/media_codecs.xml
+vendor/etc/media_codecs_cliffs_v0.xml
+vendor/etc/media_codecs_cliffs_v1.xml
+vendor/etc/media_codecs_performance_cliffs_v0.xml
+vendor/etc/media_codecs_performance_cliffs_v1.xml
+vendor/etc/media_codecs_performance_pineapple.xml
+vendor/etc/media_codecs_performance_pineapple_vendor.xml
+vendor/etc/media_codecs_pineapple.xml
+vendor/etc/media_codecs_pineapple_vendor.xml
+vendor/etc/media_profiles_V1_0.xml
+vendor/etc/media_profiles_cliffs_v0.xml
+vendor/etc/media_profiles_vendor.xml
 
 # Misc
 odm/etc/init/init.oppo.reserve.rc
@@ -2985,10 +2978,24 @@ vendor/lib64/MLPD_3.pickle
 vendor/lib64/MLPD_4.pickle
 vendor/lib64/MLPD_5.pickle
 
+# MMI
+vendor/bin/hw/vendor.qti.hardware.factory-service
+vendor/bin/hw/vendor.qti.hardware.factory@1.0-service
+vendor/bin/mmid
+vendor/etc/init/vendor.qti.hardware.factory-service.rc
+vendor/etc/init/vendor.qti.hardware.factory@1.0-service.rc
+vendor/etc/permissions/vendor.qti.hardware.factory.xml
+vendor/etc/vintf/manifest/vendor.qti.hardware.factory.ifactory.xml
+vendor/lib64/vendor.qti.hardware.factory-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.factory@1.0.so
+vendor/lib64/vendor.qti.hardware.factory@1.1.so
+
 # Native public libraries
 vendor/etc/public.libraries.txt
 
 # Neural networks
+odm/lib/rfsa/adsp/aiboost/signed/libQnnHtpV75Skel.so
+odm/lib/rfsa/adsp/aiboost/signed/libaiboostubwc_skel.so
 odm/lib64/aiboost/libQnnHtp.so;MODULE_SUFFIX=.aiboost
 odm/lib64/aiboost/libQnnHtpPrepare.so;MODULE_SUFFIX=.aiboost
 odm/lib64/aiboost/libQnnHtpV75Stub.so;MODULE_SUFFIX=.aiboost
@@ -3010,6 +3017,10 @@ odm/lib64/libQnnHtpV75CalculatorStub.so
 odm/lib64/libQnnHtpV75Stub.so
 odm/lib64/libQnnSaver.so
 odm/lib64/libQnnSystem.so
+odm/lib64/libSNPE.so
+odm/lib64/libSnpeHta.so;FIX_SONAME
+odm/lib64/libSnpeHtpPrepare.so
+odm/lib64/libSnpeHtpV75Stub.so
 odm/lib64/libaiboost.so
 odm/lib64/libaiboost_llm.so
 odm/lib64/libaiboost_qnn_external_delegate_te.so;FIX_SONAME
@@ -3025,42 +3036,10 @@ odm/etc/nfc/libnfc-mtp-SN220.conf_22877:odm/etc/libnfc-mtp-SN220.conf_22877
 odm/etc/nfc/libnfc-nci.conf_22877:vendor/etc/libnfc-nci-NXP.conf
 odm/etc/nfc/sn220u.bin_sn220tu_fw_01_01_45:vendor/firmware/sn220u.bin
 
-# OPLUS Display
-odm/bin/hw/vendor.oplus.hardware.displaypanelfeature-service
-odm/bin/cwb_utils_aidl
-odm/etc/init/vendor.oplus.hardware.displaypanelfeature-service.rc
-odm/etc/vintf/manifest/manifest_displaycolorfeature_aidl.xml
-odm/etc/vintf/manifest/manifest_oplus_cwb_aidl.xml
-odm/etc/vintf/manifest/manifest_oplus_displaypanelfeature_aidl.xml
-odm/etc/displaycolorfeaturecfg.xml
-odm/lib64/libdisplayaidlapis.so
-odm/lib64/libdisplaycolorfeature.so
-odm/lib64/libdisplayfossfeature_nature.so
-odm/lib64/libdpaservice.so
-vendor/etc/2024-01-12_platform_RSA_license_a226ad89-a187-4b14-9447-d20bfe9dac1a.pfm
-vendor/etc/oem_51_prj_OppoLTM8650_1689712162019.pfm
-vendor/lib64/libcwb_client_vendor.so
-vendor/lib64/libcwb_qcom_aidl.so
-vendor/lib64/libdtlm.so
-
-# OPLUS Log Core
-odm/bin/oldc_vnd
-odm/lib64/libolc_vnd.so
-vendor/lib64/libolc_vnd.so;MODULE_SUFFIX=_vendor
-
-# OSENSE
+# Osense
 odm/lib64/libosenseaidlhalclient.so
 odm/lib64/libosensenativeproxy_client.so
 vendor/lib64/libosensenativeproxy_client.so;MODULE_SUFFIX=_vendor
-
-# OPLUS Charger
-odm/bin/hw/gauged
-odm/bin/hw/vendor.oplus.hardware.charger-V11-service
-odm/bin/hw/wlschgd
-odm/etc/init/vendor.oplus.hardware.charger-V11-service.rc
-odm/etc/vintf/manifest/manifest_oplus_charger_aidl.xml
-odm/etc/charge.cfg
-odm/lib64/libGaiaClient_vnd.so
 
 # PD
 vendor/bin/pd-mapper
@@ -3070,6 +3049,7 @@ vendor/lib64/libpdnotifier.so
 # Peripheral manager
 vendor/bin/pm-proxy
 vendor/bin/pm-service
+vendor/lib64/libPeripheralStateUtils.so
 vendor/lib64/libperipheral_client.so
 
 # Power-off alarm
@@ -3115,7 +3095,7 @@ vendor/lib64/vendor.qti.qesdhalaidl-V2-ndk.so
 vendor/lib64/vendor.qti.qesdsys-V3-ndk.so
 vendor/lib64/vendor.qti.qesdsys-V4-ndk.so
 
-# QMI - ROG Phone 8 WW_36.0210.1420.48
+# QMI - LA.VENDOR.14.3.0.r1-16000-lanai.0-1
 vendor/bin/irsc_util|d8e9e7959c628289c013f80fea59d2611092b585
 vendor/bin/qmipriod|387d9dee63a007dd71ee1cb85c2b4bfd57f620cf
 vendor/bin/qrtr-cfg|04e8ed7e2cdb21dbbf28ccab3bd82ba7034103df
@@ -3123,25 +3103,55 @@ vendor/bin/qrtr-lookup|a6dc698874c0cac87423465db76c38c87760be9d
 vendor/bin/qrtr-ns|4d5d9eaa54bfa7b59b910b0d306d83ee1ff347c4
 vendor/etc/init/qmipriod.debug.rc|94d421875f35fdcb170070f20a221466ad87f97e
 vendor/etc/init/qmipriod.rc|94500dd5dc514fbb506ad8259a69ca57f4db72d6
-vendor/etc/seccomp_policy/qti-systemd.policy|40bf52fb50a94eb8325beefe1927d9ba155fb02a
-vendor/lib64/libidl.so|4fc09d5242f00a7a25bfdf0ae4657d83f6aed3c6
+vendor/etc/init/vendor.qti.smp2p.rc|30cb611274c7ea8510b6ca0bcbda20961e90cab4
+vendor/etc/seccomp_policy/qti-systemd.policy|e3e2cff1f0304fd17e512dcf976b1ca0cc9fffd5
+vendor/lib64/libidl.so|b03c5cb891bc51228ec5b0fc92e66e5e1b1867ab
 vendor/lib64/libmdmdetect.so|aafff54c99273e0724f890cecbfeb35d5e83d8e5
 vendor/lib64/libqcci_legacy.so|219e4827a9c99ff5a31fc22687f216bc65c72979
 vendor/lib64/libqmi.so|677761d2bf7f7104fed96881c16c5482753fedf3
-vendor/lib64/libqmi_cci.so|9f1be8689c06b8e5edaeef1b7c412f536930bc37
-vendor/lib64/libqmi_client_helper.so|b2f138cc1c0e6aabac1041be8c09b8e0c878b3a0
-vendor/lib64/libqmi_client_qmux.so|8ad2db57c5e075f3a2a326f018106e0d5f6065bf
+vendor/lib64/libqmi_cci.so|2f2be71046199783faa2d125018a024ec593b709
+vendor/lib64/libqmi_client_helper.so|8660455d7d278ba712b004ba3a0b1fc0f2742d4d
+vendor/lib64/libqmi_client_qmux.so|b54c3bcc12bafa291ca658fb165264b05b34b860
 vendor/lib64/libqmi_common_so.so|cde2b58f0b4a2b2210a929f24301940229f2db9f
 vendor/lib64/libqmi_csi.so|05402e30982d7f3f0aba81e72e2847129f22b305
-vendor/lib64/libqmi_csvt_srvc.so|c0e302b73d3513b8c26abcb465bac22c07e44b49
+vendor/lib64/libqmi_csvt_srvc.so|825be1e18d6952f4821c9fced8ec39b8fc81b493
 vendor/lib64/libqmi_encdec.so|715360b1cc55c1519aafe6c093ccdefddb3d454c
 vendor/lib64/libqmi_legacy.so|f9a8407f41d869c7669c711bf74212318ec512bc
 vendor/lib64/libqmiextservices.so|945235832ff7f743fd4bde5217dd3249727105dc
-vendor/lib64/libqmiservices.so|87af0c76f178e1f2f4165fb6ef7dee52a7bf572d
-vendor/lib64/libqrtr.so|4235566c1d5d289be35e662db77e3c1065cea756
+vendor/lib64/libqmiservices.so|5e1a2c00079e9c3238fa65df28474d7fd43377b3
+vendor/lib64/libqrtr.so|fa3bba734caf5e977cf492ac4a28dada8f5ca445
 vendor/lib64/libqsocket.so|bc4167bb1498f28d0033487b02889fb710a03983
 vendor/lib64/libsmemlog.so|b85721b1c7f9ad9e0f17171d87388edb82224624
 vendor/lib64/libsystem_health_mon.so|999838fe3ea8dbdfd6f130c0f6aabf7a631174f3
+
+# QMS
+vendor/bin/qms
+vendor/etc/init/qms.rc
+vendor/etc/seccomp_policy/qms.policy
+vendor/etc/vintf/manifest/qms-saidl.xml
+vendor/lib64/libqms_client.so
+
+# QSEECOM
+vendor/bin/hw/vendor.qti.hardware.qseecom@1.0-service
+vendor/bin/qseecomd
+vendor/etc/init/qseecomd.rc
+vendor/etc/init/vendor.qti.hardware.qseecom@1.0-service.rc
+vendor/etc/vintf/manifest/vendor.qti.hardware.qseecom@1.0-service.xml
+vendor/etc/gpfspath_oem_config.xml
+vendor/lib64/hw/vendor.qti.hardware.qseecom@1.0-impl.so
+vendor/lib64/libGPreqcancel.so
+vendor/lib64/libGPreqcancel_svc.so
+vendor/lib64/libQSEEComAPI.so
+vendor/lib64/libdrmfs.so
+vendor/lib64/libdrmtime.so
+vendor/lib64/libgpt.so
+vendor/lib64/libops.so
+vendor/lib64/libqisl.so
+vendor/lib64/librpmb.so
+vendor/lib64/libspl.so
+vendor/lib64/libssd.so
+vendor/lib64/vendor.qti.hardware.qseecom-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.qseecom@1.0.so
 
 # QVR
 vendor/bin/qvrdatalogger
@@ -3174,104 +3184,102 @@ vendor/lib64/libtracker_6dof_impl.so
 vendor/lib64/vendor.qti.hardware.qxr-V1-ndk.so;MODULE_SUFFIX=_vendor
 vendor/lib64/vendor.qti.qegahal-V1-ndk_platform.so
 
-# QSEECOM
-vendor/bin/hw/vendor.qti.hardware.qseecom@1.0-service
-vendor/bin/qseecomd
-vendor/etc/init/qseecomd.rc
-vendor/etc/init/vendor.qti.hardware.qseecom@1.0-service.rc
-vendor/etc/vintf/manifest/vendor.qti.hardware.qseecom@1.0-service.xml
-vendor/etc/gpfspath_oem_config.xml
-vendor/lib64/hw/vendor.qti.hardware.qseecom@1.0-impl.so
-vendor/lib64/libGPreqcancel.so
-vendor/lib64/libGPreqcancel_svc.so
-vendor/lib64/libQSEEComAPI.so
-vendor/lib64/libdrmfs.so
-vendor/lib64/libdrmtime.so
-vendor/lib64/libgpt.so
-vendor/lib64/libops.so
-vendor/lib64/libqisl.so
-vendor/lib64/librpmb.so
-vendor/lib64/libspl.so
-vendor/lib64/libssd.so
-vendor/lib64/vendor.qti.hardware.qseecom-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.qseecom@1.0.so
-
 # RemoteFS
 vendor/bin/rmt_storage
 vendor/etc/init/vendor.qti.rmt_storage.rc
 
-# RIL - ROG Phone 8 WW_36.0210.1420.48
+# RIL - LA.VENDOR.14.3.0.r1-16000-lanai.0-1
 vendor/bin/hw/qcrilNrd|d517d3009ab1a1dade06fd4921e60dd8add32129
 vendor/bin/ks|8b3ef949c0ed510d1bf8a3aa205b2fb28028a9a5
-vendor/bin/nicmd|d929012d80c9af404b0d0f5d44546056036000af
-vendor/bin/qms;DISABLE_CHECKELF|50ad50d19f3f5a59d3e9552e5ba7f9e0e01c721c|240725d3ca90c9efec736665f0c7af9ff16e12b5
 vendor/bin/qtigetprop|2237848e3c41ec66432602063ef0827e3efe21c0
 vendor/bin/qtisetprop|04ae58c224cfb641b0939b7b24582e66d79cbaac
-vendor/etc/init/nicmd.rc|15b7733832562fd0b922dcb579c266aab8e6e487|04d4a45ed9929fe73a1701d85e560d793b8e8d61
-vendor/etc/init/qcrilNrd.rc|8c770b54ebf09e697e765d78622fd8a0cdfef31e
-vendor/etc/init/qms.rc|7dd69c1b874e71b9ebf6a57aa31b435876aea149
+vendor/etc/init/qcrilNrd.rc|8313cbe92024923bb0e675ac4599654542a85c51
+vendor/etc/qcril_database/upgrade/config/0006.0_config.sql|5f7b092f7e4da9e444581dacf4a7f17579a638b4
+vendor/etc/qcril_database/upgrade/config/0007.0_config.sql|944f6f6d0863a17f40778c2ccfecc373cbb3275a
+vendor/etc/qcril_database/upgrade/config/0008.0_config.sql|7a014d466527ed6a995b2f05a7af4e266a038f75
+vendor/etc/qcril_database/upgrade/config/0009.0_config.sql|c77e1b6a83ca5c49851b8b689a72234ac304c3c4
+vendor/etc/qcril_database/upgrade/config/0010.0_config.sql|3a2097663d620400bb8f56344d84033c2692b545
+vendor/etc/qcril_database/upgrade/config/0011.0_config.sql|3a2097663d620400bb8f56344d84033c2692b545
+vendor/etc/qcril_database/upgrade/config/0012.0_config.sql|73b00e34327121fe4a63a68f39eae39a8a9b92da
+vendor/etc/qcril_database/upgrade/config/0013.0_config.sql|dd38f888b70b0b8d5b43e52585f5592b6763dfdb
+vendor/etc/qcril_database/upgrade/config/0014.0_config.sql|98363b4d4a8818010066d7ce839f1ff921f394d1
+vendor/etc/qcril_database/upgrade/config/0015.0_config.sql|41c63f1d3aac9a48210be0a12c3bb591c6277a6e
+vendor/etc/qcril_database/upgrade/other/0000_initial_qcrilnr.sql|cabe1d62718776a589417bed6cab712e6339fed1
+vendor/etc/qcril_database/upgrade/other/0001_version_intro_qcrilnr.sql|5fabd6cd9c33ccb8180a04a448749a4e597f5747
+vendor/etc/qcril_database/upgrade/other/0002_version_add_wps_config_qcrilnr.sql|bbfb27fa7d2a3ed4093f9282750f3299d98eb4ad
+vendor/etc/qcril_database/upgrade/other/0003_version_update_wps_config_qcrilnr.sql|8dac6ffa609d95330a47b51046e06270536176c5
+vendor/etc/qcril_database/upgrade/other/0004_version_update_ecc_table_qcrilnr.sql|df37a7ff3c031505c91d3eea5257249339d6b7af
+vendor/etc/qcril_database/upgrade/other/0005_version_update_ecc_table_qcrilnr.sql|609cb5957c2ad60d794ec3d4cbbdba3cc9296b0e
+vendor/etc/qcril_database/upgrade/other/0006_version_change_property_table_qcrilnr.sql|92773aac0a541bf5918c584bbfabccffc47775c5
+vendor/etc/qcril_database/upgrade/other/0007_version_update_ecc_table_qcrilnr.sql|f558c567513a9a50ded3d4c34bc55006035b66e9
+vendor/etc/qcril_database/upgrade/other/0008_version_update_ecc_table.sql|73e725eb9c2633ed30ca77307bc224e06c84f741
+vendor/etc/qcril_database/upgrade/other/0009_version_update_ecc_table.sql|d349a4a526211739b521fb163f75ad9feda6b31d
+vendor/etc/qcril_database/upgrade/other/0010_version_update_ecc_table.sql|67c33072ee04f3c6b21881146f117f5abd4b29a6
+vendor/etc/qcril_database/upgrade/other/0011_version_update_ecc_table.sql|d1b89301899dbba4ca6837a3e1d9024ca69872d2
+vendor/etc/qcril_database/upgrade/other/0012_version_update_ecc_table.sql|6ba02bb415b2cc29b140c8646a80b4150047283a
+vendor/etc/qcril_database/upgrade/other/0013_version_update_ecc_table.sql|035dfd83abba41ea447c05a268ad2238e19ef4c2
+vendor/etc/qcril_database/upgrade/other/0014_version_update_modules.sql|d7e240751f803d6fc6e8444d9975a13297d698d5
+vendor/etc/qcril_database/upgrade/other/0015_version_add_iccid_clir_pref_table.sql|340872bca3fa5fbfe5f9fb8c16bf626d1001abef
+vendor/etc/qcril_database/qcrilNr.db|845e68a2bab39255e4845bacf8c6f819f15c5808
 vendor/etc/seccomp_policy/qcrilnr@2.0.policy|99d93cdd565d634cff4a4f55fc42587c8ff48ae8
-vendor/etc/seccomp_policy/qms.policy|4fdedb680185a5695a9a94a368689fb3e67f2c20
-vendor/etc/telephony_packages.xml|74e46752734db56332d2dd79ee1a1d89cb5dd328
 vendor/etc/vintf/manifest/android.hardware.radio.config.xml|aa4c5db79ae6816ad9efb60a7b40d5202004efb9
 vendor/etc/vintf/manifest/deviceinfo-saidl.xml|6c28929798adc1b679218c28714eb3f2f7f83409
-vendor/etc/vintf/manifest/qms-saidl.xml|e5d1606598f75dbcee4d15a247635b4c655ebf9c
 vendor/etc/vintf/manifest/vendor.qti.hardware.radio.qtiradioconfig.xml|e31790aaaa7e394b8282d98b61ffe30d9de046b9
-vendor/lib64/deviceInfoServiceModuleNr.so|2666c85b84cce782da9f19ae9cf60b88b6222521
+vendor/etc/telephony_packages.xml|a1d71c4384e24ffdf338c34450923defbe0a7382
+vendor/lib64/deviceInfoServiceModuleNr.so|f46268401e9a1fc04a6d149d491347b1f625edf5
 vendor/lib64/libQtiRilLoadable.so|867ee06f0d4cf4c46a71e6aaac2353703af07190
-vendor/lib64/liblqe.so|5dea93fd09e674473c89218eaf289bd3a2b322fe
-vendor/lib64/libqcrilDataModule.so|7edda75fbc1aab1f5ac40b545df04c8235666254
-vendor/lib64/libqcrilNr.so|560dee5044c9e64b29ac0b341e1943f8be53f3b1
-vendor/lib64/libqcrilNrCellInfoModule.so|0ed563d8fb0b1f75fc9d8af8841461cb24439c82
-vendor/lib64/libqcrilNrFramework.so|190cae132807fe86cf3a9081f566576ca67ccd9e
-vendor/lib64/libqcrilNrImsModule.so|119ecbfc0a77d315384cbdba1ae00ffb8f278623
-vendor/lib64/libqcrilNrLogger.so|d0b4a2fcac6f1ce242287a3fc966a3f6a4aba962
-vendor/lib64/libqcrilNrPbmModule.so|5cf66ac3c143fcbc634846357e2d5863dd8d2321
+vendor/lib64/liblqe.so|25c674fa88f7704fcd210925be2c5ae3faa7983a
+vendor/lib64/libqcrilDataModule.so|fce2c95b8265c263d48d77beea4b62c2a3bb41cb
+vendor/lib64/libqcrilNr.so|0cd851e670675222e67e1bbf57284aef425d0363
+vendor/lib64/libqcrilNrCellInfoModule.so|64ca0dd2cc2d74a0d9c630ff051cca3ff8f349a6
+vendor/lib64/libqcrilNrFramework.so|5701aee4e89eb631c5afc11fc0fc6260fd90b419
+vendor/lib64/libqcrilNrImsModule.so|32568a48c482deebc56aa75ba3c3e1b243bb7897
+vendor/lib64/libqcrilNrLogger.so|be40b4acf1973c100fbea6c2bff19aff5472d526
+vendor/lib64/libqcrilNrPbmModule.so|2180ae4019296cedb0dc2622e5c4b9dbe485c977
 vendor/lib64/libqcrilNrQtiBus.so|2058b8a128e9573fd4c51396fc334cbaff49f599
 vendor/lib64/libqcrilNrQtiMutex.so|98effdc73ffd08e77dd23bb9f771c6400c854bfa
-vendor/lib64/libqcrilNrSmsModule.so|32dcf293026716389b3fe1ee4b92b7ee958765b7
-vendor/lib64/libqcrilNrSocketModule.so|207de66ee41b2ed92846cd4e531b0f44c2067fc3
-vendor/lib64/libqcrilNrVoiceModule.so|35b95602b5e33da040efb44a2713cb265df0addf
+vendor/lib64/libqcrilNrSmsModule.so|b6bc4f06b56182a05b267023d666dd6190f7629c
+vendor/lib64/libqcrilNrSocketModule.so|c1459b6dd6388e15a5ffde3863f0c9abe5f1f432
+vendor/lib64/libqcrilNrVoiceModule.so|2994c6196b5e81ceca86919aba4df5208c571410
 vendor/lib64/libqcrildataaidl.so|7118c99e2e1442276bb4ea8aa0f10161ee24162e
-vendor/lib64/libqcrildatactl.so|c0d262fdbaaccf155787dc20647d2950efd21f28
+vendor/lib64/libqcrildatactl.so|2f6d7f00137d5907c4127e119c224f65164b6cd7
 vendor/lib64/libqcrildataqos.so|d0b384742fa49bde6a24fb1b70da2dad98e730ae
-vendor/lib64/libqdpr.so|786c37688cb3ff4e5925fdd23f202444f205a50f
-vendor/lib64/libqms.so|f6d3c024766705d1a782dc139f6074082b25bbfe
-vendor/lib64/libqms_client.so|454e3b687f889572d7293b375b7caad74a621250|d8534eee53aa8181317ce9fb22e0f339b7ec1c24
-vendor/lib64/libril-db.so|fb8b1f87f1d91e67e05ed6200aedd80778e6ec79
-vendor/lib64/libril-legacy.so|86ae46d28629df865be8aec5623c22403b797c7d
-vendor/lib64/libril-qc-ltedirectdisc.so|fd9934e0709bb691791a400e01e7cc6ddde12c9f
-vendor/lib64/libril-qc-radioconfig.so|b0aae4d5aa9d144da0abc8a5c21e0f16e2ce1cc2
+vendor/lib64/libqdpr.so|304bd22ac2a236ee896d2043db3e26d4320570cb
+vendor/lib64/libqms.so|a34181cb63cad75cd2d5e594d9c95084ac5a835d
+vendor/lib64/libril-db.so|d49832afc15be53b3adae58054cc6afff9f8fd28
+vendor/lib64/libril-legacy.so|06ed44e74799b7853618dc782f6fc5fd52b0fcff
+vendor/lib64/libril-qc-ltedirectdisc.so|d1de369ea2734b1617414d2fcc71d0bc742af383
+vendor/lib64/libril-qc-radioconfig.so|cd802d69503d54f0a83ae7a255f66078cba3b313
 vendor/lib64/librilqmimiscservices.so|7245ed9facfa523e4d001bcdd6934644884ae087
-vendor/lib64/libtlpd.so|54f653f64ca705a0ad6bffc1bb00466c4be59031
-vendor/lib64/libtlpd_configmgr.so|55339dc2f1b4623835a240403b14b092303f55c7
-vendor/lib64/libtlpd_crypto.so|b028dfb7e450037ef682e8b1c245c7279f90e0c5
-vendor/lib64/libtlpd_internal.so|4d7b6c6b7b694533e792e168a0f0d6aec53e3825
-vendor/lib64/libtlpd_logger.so|ed114bc8c558617f83ca239622f4e61d06163ff8
-vendor/lib64/qcrilInterfaces.so|e7b050aa508e8778c6d4ebf03336acf79f3ae31e
+vendor/lib64/libtlpd.so|e19f5e3994141506bc6c3a38e49c3f6afc44c399
+vendor/lib64/libtlpd_configmgr.so|15cf91b9628f7935a60ba4b3a954e7b1f2bbcdf5
+vendor/lib64/libtlpd_crypto.so|0db10dc03039dfd0c54e029c75702251d55cffa8
+vendor/lib64/libtlpd_internal.so|f406550ea1743e98ab86c117b28ddaef0b7e4b25
+vendor/lib64/libtlpd_logger.so|bf309744b3aa7a639921b50a362efeae50144d34
+vendor/lib64/qcrilInterfaces.so|b9aead63baa355e16a36f558438bad58e213b568
 vendor/lib64/qcrilIntermodulemsgs.so|a84e01f870dbf50b7866929250e3e7c290999dc7
-vendor/lib64/qcrilMarshal.so|f222f8c25efd7829c29f761f51e7753c07f398bc
-vendor/lib64/qcrilNrQmiModule.so|0514cd8a56f01f48377ce1353e9a1715e30a915f
+vendor/lib64/qcrilMarshal.so|f6799505898206b80d18b695ce629e7b9f01069d
+vendor/lib64/qcrilNrQmiModule.so|8ae0a8a0fea27143e33529b0636bb3ebc19827fd
 vendor/lib64/qcrilNrSecureMode.so|026db12f3e02c5ee04eb1a073a5140c2f8a8c24d
-vendor/lib64/qcrilNr_aidl_IQtiRadioConfig.so|d530a9b25a553f440d83058326ea445a419a7b1a
-vendor/lib64/qcrilNr_aidl_IRadioConfig.so|93e15790371dac3e758ef6c7991c2c0a01567625
-vendor/lib64/qcrilNr_aidl_IRadioMessaging.so|4cbca0d0ce200ae82731b2c9b355300d49366f09
-vendor/lib64/qcrilNr_aidl_IRadioModem.so|e0632add8a374290a0bdc53343c823ccafe0fabe
-vendor/lib64/qcrilNr_aidl_IRadioNetwork.so|b8de887604eb7ccc62a3a1edb74a813e2275cb10
-vendor/lib64/qcrilNr_aidl_IRadioSap.so|bf93af95e9fed977dbb9467e8f2d130e94c2e5af
-vendor/lib64/qcrilNr_aidl_IRadioSim.so|331d757e746895a595c8ec1ec415345f8ff5be77
-vendor/lib64/qcrilNr_aidl_IRadioVoice.so|0b817c44431436af7130c7c8e0a9a2d9de19e9ef
-vendor/lib64/qcrilNr_aidl_SecureElementService.so|b6e68361930f3408410febc3cdaf918e3b8f37d1
+vendor/lib64/qcrilNr_aidl_IQtiRadioConfig.so|a52a0858efdf968198f120ba577e918293819293
+vendor/lib64/qcrilNr_aidl_IRadioConfig.so|1623ff3ca04181f5a9e82db431cfa0bc7e62c8b2
+vendor/lib64/qcrilNr_aidl_IRadioMessaging.so|92bc42dbe13c65f236ec5b3a3f1326ec8916e7d8
+vendor/lib64/qcrilNr_aidl_IRadioModem.so|d818847ba6d72a1824109ca0c00fc595e580def1
+vendor/lib64/qcrilNr_aidl_IRadioNetwork.so|98d681e53fea46f95a04a813a4c34f0868f4b0fd
+vendor/lib64/qcrilNr_aidl_IRadioSap.so|3fbb2cb081d550528b8b10651107ec6df0932c83
+vendor/lib64/qcrilNr_aidl_IRadioSim.so|9a3907df3381a8ebf294b05ada2e08a744083bae
+vendor/lib64/qcrilNr_aidl_IRadioVoice.so|96d42bde73a747e04c6dc60f0567ae794868bf57
+vendor/lib64/qcrilNr_aidl_SecureElementService.so|f0bed023351f95385df069af2808bef3bbd47402
 vendor/lib64/qcrilNr_aidl_UimLpaService.so|1e65f6fe21859d03380298df003949ac0d2c2e3d
 vendor/lib64/qcrilNr_aidl_UimRemoteClient.so|d3c2387af640001564fbc6459998c40efb75edf5
 vendor/lib64/qcrilNr_aidl_UimRemoteServer.so|126d77f57feac46a41aa3e644110f47c486e5505
 vendor/lib64/qcrilNr_aidl_UimService.so|20762e92feed7894b50e6745f9aeca3158470e44
 vendor/lib64/qcrilNr_aidl_common.so|7c214c8b63163911979e70ebdfc76603ace0d4fc
-vendor/lib64/qcril_client.so|8f07db489ca32c072742a1f852d4ee1461e8f2af
-vendor/lib64/qcrild_libqcrilnr.so|9cbdbfe052b1d017dc216689913cd6b1fa2d6bcb
+vendor/lib64/qcril_client.so|9a2d15e5910ef15de72157bf91bcb17c7978c2e7
+vendor/lib64/qcrild_libqcrilnr.so|0064046a79875ebd2d0fc68a991336102212db9b
 vendor/lib64/qcrild_libqcrilnrutils.so|0a8ed796641259284f9375afc9a7afbaa9106eb7
 vendor/lib64/qtiPeripheralMgr.so|ec268fd9b92acba350c53acd4e04eb9f8cdea9b7
-vendor/lib64/qtiril-utils.so|9a9a6ce1f6d0b05a5a86d9795612e62b0ac8e148
+vendor/lib64/qtiril-utils.so|d9719fc8117b74f2cc487b16a86464c6e23403c5
 vendor/lib64/qtiwakelock.so|2c8ab8a319fb8e8d6584a8f23918c713e815c683
 vendor/lib64/vendor.qti.hardware.data.connection@1.0.so;MODULE_SUFFIX=_vendor|3a66dd9a2177734f96fc1cda4e7575aa4096f770
 vendor/lib64/vendor.qti.hardware.data.connection@1.1.so;MODULE_SUFFIX=_vendor|aed65b3a2ce6368b3e9997d044c0ad3f45af7070
@@ -3300,6 +3308,8 @@ vendor/lib64/vendor.qti.hardware.radio.qtiradio@2.4.so;MODULE_SUFFIX=_vendor|608
 vendor/lib64/vendor.qti.hardware.radio.qtiradio@2.5.so;MODULE_SUFFIX=_vendor|c6cad9acc565fba627d6f02da163cb204ef746b9
 vendor/lib64/vendor.qti.hardware.radio.qtiradio@2.6.so;MODULE_SUFFIX=_vendor|4731f97de06534275e6122576f773b4711a5fc8c
 vendor/lib64/vendor.qti.hardware.radio.qtiradioconfig-V4-ndk.so|f58d77c4e024abaa02fe28646e716c21af02ead9
+
+# RIL (UIM) - LA.VENDOR.14.3.0.r1-16000-lanai.0-1
 vendor/lib64/vendor.qti.hardware.radio.uim-V1-ndk.so|ff6d51c0b5a674e39b079808b07131b46185c0df
 vendor/lib64/vendor.qti.hardware.radio.uim@1.0.so;MODULE_SUFFIX=_vendor|8e9124b5d574c6c7804c6a65ae460702412d39b0
 vendor/lib64/vendor.qti.hardware.radio.uim@1.1.so;MODULE_SUFFIX=_vendor|9c9407b3b111ebde4c2942336d7a0963dbebb815
@@ -3311,34 +3321,17 @@ vendor/lib64/vendor.qti.hardware.radio.uim_remote_client@1.2.so;MODULE_SUFFIX=_v
 vendor/lib64/vendor.qti.hardware.radio.uim_remote_server-V1-ndk.so|c4fd55dd1d1980d21295b2e20beaa8d90cc12deb
 vendor/lib64/vendor.qti.hardware.radio.uim_remote_server@1.0.so;MODULE_SUFFIX=_vendor|605dcdd1ed07c0b91ebff20fdc0640d13631ef32
 
-# RIL DB
-vendor/etc/qcril_database/qcrilNr.db
-vendor/etc/qcril_database/upgrade/config/0006.0_config.sql
-vendor/etc/qcril_database/upgrade/config/0007.0_config.sql
-vendor/etc/qcril_database/upgrade/config/0008.0_config.sql
-vendor/etc/qcril_database/upgrade/config/0009.0_config.sql
-vendor/etc/qcril_database/upgrade/config/0010.0_config.sql
-vendor/etc/qcril_database/upgrade/config/0011.0_config.sql
-vendor/etc/qcril_database/upgrade/config/0012.0_config.sql
-vendor/etc/qcril_database/upgrade/config/0013.0_config.sql
-vendor/etc/qcril_database/upgrade/config/0014.0_config.sql
-vendor/etc/qcril_database/upgrade/config/0015.0_config.sql
-vendor/etc/qcril_database/upgrade/other/0000_initial_qcrilnr.sql
-vendor/etc/qcril_database/upgrade/other/0001_version_intro_qcrilnr.sql
-vendor/etc/qcril_database/upgrade/other/0002_version_add_wps_config_qcrilnr.sql
-vendor/etc/qcril_database/upgrade/other/0003_version_update_wps_config_qcrilnr.sql
-vendor/etc/qcril_database/upgrade/other/0004_version_update_ecc_table_qcrilnr.sql
-vendor/etc/qcril_database/upgrade/other/0005_version_update_ecc_table_qcrilnr.sql
-vendor/etc/qcril_database/upgrade/other/0006_version_change_property_table_qcrilnr.sql
-vendor/etc/qcril_database/upgrade/other/0007_version_update_ecc_table_qcrilnr.sql
-vendor/etc/qcril_database/upgrade/other/0008_version_update_ecc_table.sql
-vendor/etc/qcril_database/upgrade/other/0009_version_update_ecc_table.sql
-vendor/etc/qcril_database/upgrade/other/0010_version_update_ecc_table.sql
-vendor/etc/qcril_database/upgrade/other/0011_version_update_ecc_table.sql
-vendor/etc/qcril_database/upgrade/other/0012_version_update_ecc_table.sql
-vendor/etc/qcril_database/upgrade/other/0013_version_update_ecc_table.sql
-vendor/etc/qcril_database/upgrade/other/0014_version_update_modules.sql
-vendor/etc/qcril_database/upgrade/other/0015_version_add_iccid_clir_pref_table.sql
+# Risk detection firmware
+odm/vendor/firmware/antdtx.b00
+odm/vendor/firmware/antdtx.b01
+odm/vendor/firmware/antdtx.b02
+odm/vendor/firmware/antdtx.b03
+odm/vendor/firmware/antdtx.b04
+odm/vendor/firmware/antdtx.b05
+odm/vendor/firmware/antdtx.b06
+odm/vendor/firmware/antdtx.b07
+odm/vendor/firmware/antdtx.b08
+odm/vendor/firmware/antdtx.mdt
 
 # SCVE
 vendor/lib64/libFace3DTA.so
@@ -3361,41 +3354,21 @@ vendor/lib64/hw/libEseUtils.so
 vendor/lib64/libGPQeSE.so
 vendor/lib64/libesesbprovision.so
 
-# SMC Invoke
-vendor/lib64/libminkdescriptor.so
-vendor/lib64/libminksocket_vendor.so
-vendor/lib64/libnative-api.so
-vendor/lib64/libqcbor.so
+# Secure processor
+vendor/lib64/libspcom.so
 
-# Soter
-odm/lib64/vendor.qti.hardware.soter@1.0.so
-vendor/bin/hw/vendor.qti.hardware.soter-service
-vendor/bin/vendor.qti.hardware.soter-provision
-vendor/etc/init/vendor.qti.hardware.soter-service.rc
-vendor/etc/vintf/manifest/vendor.qti.hardware.soter-service.xml
-vendor/lib64/hw/vendor.qti.hardware.soter-impl.so
-vendor/lib64/vendor.qti.hardware.soter-V1-ndk.so
-
-# SSR
-vendor/bin/ssr_diag
-vendor/bin/ssr_setup
-vendor/bin/subsystem_ramdump
-vendor/lib64/libsubsystem_control.so
-
-# SXR
-vendor/bin/hw/sxrservice
-vendor/etc/init/sxrd.rc
-vendor/etc/seccomp_policy/sxr@2.0.policy
-vendor/lib64/libsxrservice.so
-vendor/lib64/libsxrservice_client.qti.so
+# Security
+vendor/bin/hw/android.hardware.security.keymint-service-qti
+vendor/bin/KmInstallKeybox
+vendor/etc/init/android.hardware.security.keymint-service-qti.rc
+vendor/etc/vintf/manifest/android.hardware.security.keymint-service-qti.xml
+vendor/lib64/libkeymasterdeviceutils.so
+vendor/lib64/libkeymasterprovision.so
+vendor/lib64/libkeymasterutils.so
+vendor/lib64/libqtikeymaster4.so
+vendor/lib64/libqtikeymint.so
 
 # Sensors
-odm/bin/hw/vendor-oplus-hardware-oplusSensor-V1-service
-odm/bin/oplus_sensor_fb
-odm/etc/init/init.oplus.sensor.rc
-odm/etc/init/vendor-oplus-hardware-oplusSensor-V1-service.rc
-odm/etc/vintf/manifest/manifest_oplusSensor_aidl.xml
-odm/lib64/liboplus_service.so
 vendor/bin/hw/vendor.qti.hardware.sensorscalibrate-service
 vendor/bin/init.qcom.sensors.sh
 vendor/bin/qsap_sensors
@@ -3408,7 +3381,6 @@ vendor/etc/init/vendor.sensors.qti.rc
 vendor/etc/init/vendor.sensors.sscrpcd.rc
 vendor/etc/permissions/vendor-qti-hardware-sensorscalibrate.xml
 vendor/etc/seccomp_policy/qsap_sensors.policy
-vendor/etc/sensors/hals.conf
 vendor/etc/vintf/manifest/vendor.qti.hardware.sensorscalibrate.xml
 vendor/lib64/libSensorsInterface.so
 vendor/lib64/libnanopb.so
@@ -3431,7 +3403,15 @@ vendor/lib64/libssc_default_listener.so
 vendor/lib64/sensors.qsh.so
 vendor/lib64/vendor.qti.hardware.sensorscalibrate-V1-ndk.so
 
-# Sensors config
+# Sensors (Oplus)
+odm/bin/hw/vendor-oplus-hardware-oplusSensor-V1-service
+odm/bin/oplus_sensor_fb
+odm/etc/init/init.oplus.sensor.rc
+odm/etc/init/vendor-oplus-hardware-oplusSensor-V1-service.rc
+odm/etc/vintf/manifest/manifest_oplusSensor_aidl.xml
+odm/lib64/liboplus_service.so
+
+# Sensors configs
 my_product/etc/fusionlight_profile/fusionlight_Main_1_3.json:odm/etc/fusionlight_profile/fusionlight_Main_1_3.json
 odm/etc/sensor/config/json_list
 odm/etc/sensor/config/lanai_mtp_ak09919.json
@@ -3564,7 +3544,27 @@ vendor/etc/sensors/config/sns_tilt_sw_enabled.json
 vendor/etc/sensors/config/sns_tilt_to_wake.json
 vendor/etc/sensors/config/sns_transport_ppe.json
 vendor/etc/sensors/config/sns_wrist_pedo.json
+vendor/etc/sensors/hals.conf
 vendor/etc/sensors/sns_reg_config
+
+# SMC Invoke
+vendor/lib64/libminkdescriptor.so
+vendor/lib64/libminksocket_vendor.so
+vendor/lib64/libnative-api.so
+vendor/lib64/libqcbor.so
+
+# SSR
+vendor/bin/ssr_diag
+vendor/bin/ssr_setup
+vendor/bin/subsystem_ramdump
+vendor/lib64/libsubsystem_control.so
+
+# SXR
+vendor/bin/hw/sxrservice
+vendor/etc/init/sxrd.rc
+vendor/etc/seccomp_policy/sxr@2.0.policy
+vendor/lib64/libsxrservice.so
+vendor/lib64/libsxrservice_client.qti.so
 
 # Synx
 vendor/lib64/libos.so
@@ -3586,18 +3586,14 @@ vendor/bin/time_daemon
 vendor/etc/init/init.time_daemon.rc
 vendor/lib64/libtime_genoff.so
 
-# Trusted Execution Environment connector
-vendor/lib64/libGPMTEEC_vendor.so
-vendor/lib64/libGPTEE_vendor.so
-vendor/lib64/vendor.qti.hardware.qteeconnector@1.0.so
+# Touch
+odm/bin/hw/vendor-oplus-hardware-touch-V2-service
+odm/bin/touchDaemon
+odm/etc/init/init.touchDaemon.rc
+odm/etc/init/vendor-oplus-hardware-touch-V2-service.rc
+odm/etc/vintf/manifest/manifest_touch_aidl.xml
 
-# Trusted User Interface
-vendor/lib64/libTxPwrJni.so
-vendor/lib64/libcpion.so
-vendor/lib64/libsi.so
-vendor/lib64/libtrustedapploader.so
-
-# Touchscreen firmware
+# Touch firmware
 odm/firmware/tp/22825/FW_S3910_BOE.img
 odm/firmware/tp/22825/FW_S3910_BOE_FAE.img
 odm/firmware/tp/22825/FW_S3910_BOE_HBP.img
@@ -3624,6 +3620,23 @@ odm/firmware/tp/22825/sys_edge_touch_config.xml
 odm/firmware/tp/22825/sys_touch_algo_feature_config.xml
 odm/firmware/tp/22825/sys_touch_function_feature_config.xml
 
+# Trusted execution environment connector
+vendor/lib64/libGPMTEEC_vendor.so
+vendor/lib64/libGPTEE_vendor.so
+vendor/lib64/vendor.qti.hardware.qteeconnector@1.0.so
+
+# Trusted user interface
+vendor/lib64/libTxPwrJni.so
+vendor/lib64/libsi.so
+vendor/lib64/libtrustedapploader.so
+
+# UBWCP
+vendor/bin/ubwcconvert
+vendor/lib64/libubwcp.so
+
+# UFS
+vendor/lib64/libsgutils2.so
+
 # UFS firmware
 odm/firmware/ufs/SAMSUNG-KLUDG4UHDC-B0E1.bin
 odm/firmware/ufs/SAMSUNG-KLUEG4RHHD-B0G1.bin
@@ -3634,10 +3647,14 @@ odm/firmware/ufs/SAMSUNG-KLUGGARHHD-B0G1.bin
 odm/firmware/ufs/SKhynix-HN8T274EJKX130.bin
 odm/firmware/ufs/move_target_ufs_fw_to_oplusreserve1.sh
 
+# Vibrator
+odm/lib64/libtfavib.so
+
 # Video
 vendor/lib64/libstreamparser.so
 vendor/lib64/libvideotxr.so
 vendor/lib64/libvideoutils.so
+vendor/lib64/qti.video.utils.videobufferlayout.so
 
 # VM
 vendor/bin/vmmgr
@@ -3670,14 +3687,11 @@ vendor/firmware/vpu30_2v_unsigned.mbn
 vendor/firmware/vpu33_4v.mbn
 vendor/firmware/vpu33_4v_unsigned.mbn
 
-# UBWCP
-vendor/bin/ubwcconvert
-vendor/lib64/libubwcp.so
-
 # Widevine DRM
 vendor/apex/com.google.android.widevine.nonupdatable.apex
 vendor/etc/vintf/manifest/android.hardware.drm-service.xml
 vendor/etc/oplus_Widevine_licenses.pfm
+vendor/lib64/libcpion.so
 
 # WiFi
 odm/bin/init.oplus.wifi.sh
@@ -3690,7 +3704,7 @@ odm/etc/wifi/kiwi/regdb.bin
 odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini
 vendor/etc/init/init.vendor.wlan.rc
 
-# WiFi Display
+# WiFi Display (vendor)
 vendor/bin/wfdhdcphalservice
 vendor/bin/wfdvndservice
 vendor/bin/wifidisplayhalservice
@@ -3703,6 +3717,7 @@ vendor/etc/seccomp_policy/wifidisplayhalservice.policy
 vendor/etc/vintf/manifest/vendor.qti.hardware.wifidisplaysession-service.xml
 vendor/etc/wfdconfig.xml
 vendor/lib64/libFileMux_proprietary.so
+vendor/lib64/libmmosal_vendor.so
 vendor/lib64/libmmrtpdecoder_vendor.so
 vendor/lib64/libmmrtpencoder_vendor.so
 vendor/lib64/libwfdcodecv4l2_proprietary.so

@@ -32,18 +32,11 @@ PRODUCT_PACKAGES += \
     tri-state-key-calibrate
 
 # Audio
-PRODUCT_PACKAGES += \
-    android.hardware.audio.service \
-    sound_trigger.primary.pineapple
-
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/audio/audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_pineapple/audio_policy_configuration.xml \
-    $(LOCAL_PATH)/configs/audio/audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_pineapple_qssi/audio_policy_configuration.xml \
     $(LOCAL_PATH)/configs/audio/audio_policy_volumes.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_volumes.xml \
     $(LOCAL_PATH)/configs/audio/default_volume_tables.xml:$(TARGET_COPY_OUT_VENDOR)/etc/default_volume_tables.xml
 
-$(call soong_config_set_bool,android_hardware_audio,run_64bit,true)
-$(call soong_config_set_bool,android_hardware_audio,skip_speaker_layout_channel_mask_field,true)
 $(call soong_config_set,qtiaudio,feature_agm_hidl,true)
 $(call soong_config_set,qtiaudio,feature_gef_support,true)
 $(call soong_config_set,qtiaudio,feature_instance_id,true)
@@ -86,18 +79,28 @@ $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 PRODUCT_SET_DEBUGFS_RESTRICTIONS := true
 
 # Display
+PRODUCT_PACKAGES += \
+    OplusMemc
+
 PRODUCT_ODM_PROPERTIES += \
     persist.sys.sf.color_mode=0 \
     vendor.display.disable_hw_recovery_dump=1 \
     vendor.display.enable_hdr10_gpu_target=0
 
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946450791512195.xml
+    $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946450791512195.xml \
+    $(LOCAL_PATH)/configs/display/sdm_display_resolution_extn.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/sdm_display_resolution_extn.xml
 
+$(call soong_config_set_bool,oplus_memc,enabled,true)
+$(call soong_config_set_bool,qtidisplay,bitclk_rate_permissive,true)
+$(call soong_config_set_bool,qtidisplay,legacy_cwb_config,true)
 $(call soong_config_set_bool,qtidisplay,oplus_udfps,true)
 $(call soong_config_set_bool,qtidisplay,pxlw_hw_iris7,true)
 $(call soong_config_set,qtidisplay,pxlw_vendor_namespace,vendor/oneplus/oneplus12)
 $(call soong_config_set,qtidisplay,pxlw_color_config_include,$(LOCAL_PATH)/display/include)
+$(call soong_config_set,surfaceflinger,frame_rate_category_high,120)
+$(call soong_config_set,surfaceflinger,frame_rate_category_min,10)
+$(call soong_config_set,surfaceflinger,arr_use_oplus_ltpo_rates,true)
 
 # DRM
 PRODUCT_PACKAGES += \
@@ -231,7 +234,6 @@ $(call inherit-product, hardware/oplus/overlay/overlay.mk)
 PRODUCT_ENFORCE_RRO_TARGETS := *
 PRODUCT_PACKAGES += \
     ApertureResTarget \
-    CarrierConfigResCommon \
     FrameworksResEuicc_EU \
     FrameworksResEuicc_NA \
     FrameworksResTargetCommon \
@@ -288,8 +290,8 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     android.hardware.sensors-service.oplus-multihal \
     sensors.dynamic_sensor_hal \
-    sensors.fusionlight \
     sensors.oplus \
+    sensors.udfps \
     vendor.lineage.oplus_als.service
 
 PRODUCT_COPY_FILES += \
@@ -309,6 +311,7 @@ PRODUCT_COPY_FILES += \
 $(call soong_config_set,oplus_sensors,uses_tap_sensor,true)
 $(call soong_config_set,oplus_sensors,uses_double_tap_sensor,true)
 $(call soong_config_set,oplus_sensors,uses_als_capture,true)
+$(call soong_config_set_bool,OPLUS_SENSORS,ENABLE_FUSIONLIGHT,true)
 
 # Shipping API
 BOARD_SHIPPING_API_LEVEL := 34
@@ -318,6 +321,7 @@ PRODUCT_SHIPPING_API_LEVEL += $(BOARD_SHIPPING_API_LEVEL)
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
     hardware/oplus \
+    hardware/pixelworks/interfaces \
     vendor/oneplus/ir
 
 # Storage
@@ -325,10 +329,14 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
 
 # Telephony
 PRODUCT_PACKAGES += \
+    nrmodeswitcher \
+    OplusEsimSwitcher \
     OplusEuicc
 
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.telephony.euicc.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/android.hardware.telephony.euicc.xml
+
+$(call inherit-product, hardware/oplus/oplus-fwk/oplus-fwk.mk)
 
 # Thermal
 PRODUCT_PACKAGES += \
@@ -336,8 +344,13 @@ PRODUCT_PACKAGES += \
 
 # Touch
 PRODUCT_PACKAGES += \
-    touchDaemon \
-    vendor.oplus.hardware.touch@2.0-service
+    OplusTouchSettings \
+    TouchGestures \
+    vendor.lineage.touch-service.oplus
+
+$(call soong_config_set,OPLUS_LINEAGE_TOUCH_HAL,INCLUDE_DIR,$(LOCAL_PATH)/touch/include)
+$(call soong_config_set_bool,OPLUS_LINEAGE_TOUCH_HAL,USE_OPLUSTOUCH,true)
+$(call soong_config_set_bool,OPLUS_LINEAGE_TOUCH_HAL,ENABLE_GM,true)
 
 # Update engine
 PRODUCT_PACKAGES += \
