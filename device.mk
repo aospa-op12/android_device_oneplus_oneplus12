@@ -45,6 +45,9 @@ $(call soong_config_set,qtiaudio,lvacfs_headers,//device/oneplus/oneplus12:liblv
 $(call soong_config_set,qtiaudio,pal_prefer_master_gain,true)
 $(call soong_config_set,qtiaudio,target_uses_oplus_speaker_protection,true)
 
+# Bluetooth
+$(call soong_config_set_bool,qti_bluetooth,btif_a2dp_reconnect_on_acl_reconnect,true)
+
 # Boot animation
 TARGET_SCREEN_HEIGHT := 3216
 TARGET_SCREEN_WIDTH := 1440
